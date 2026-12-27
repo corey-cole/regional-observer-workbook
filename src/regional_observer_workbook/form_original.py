@@ -57,6 +57,23 @@ def load_features(
     return features
 
 
+def list_pages(revision: Revision, form_name: FormName) -> list[str]:
+    """Return the pages packaged for a form, such as `["page1", "page1-b"]`.
+
+    A letter after the page number is another printing of the same page: the same cells,
+    with the columns in slightly different places.
+    """
+    folder = _asset_dir(revision, form_name)
+    if not folder.is_dir():
+        return []
+    suffix = ".schema.json"
+    return sorted(
+        item.name.removesuffix(suffix)
+        for item in folder.iterdir()
+        if item.name.endswith(suffix)
+    )
+
+
 def list_regions(
     revision: Revision,
     form_name: FormName,

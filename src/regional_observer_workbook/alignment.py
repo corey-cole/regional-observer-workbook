@@ -35,6 +35,7 @@ import numpy.typing as npt
 
 from .camera_calibration import CameraCalibration, undistort_image
 from .consts import FormName, Revision
+from .form_original import list_pages
 from .form_original import load as load_form_original
 from .form_original import load_features as load_packaged_features
 from .operations import (
@@ -535,6 +536,61 @@ def align_scan(
         diag["inlier_ratio"] * 100.0,
     )
     return AlignmentResult(aligned_gray=aligned, homography=H, diagnostics=diag)
+
+
+def align_to_best_page(
+    scan: npt.NDArray[np.uint8],
+    revision: Revision,
+    form_name: FormName,
+    *,
+    algorithm: str = "brisk",
+    pages: Sequence[str] | None = None,
+) -> tuple[str, AlignmentResult]:
+    """Align an upright flatbed scan to whichever printing of a form it matches best.
+
+    Some editions were printed more than once with the columns in different places (see
+    `list_pages`). This aligns the scan to each one and keeps the one with the most RANSAC
+    inliers. Load the bounding boxes for the page it returns, not for `page1`.
+
+    A scan wider than the template is shrunk to the template's width first, which matters for
+    the 200 dpi scans that archives hold. As in `align_scan`, the homography is then from
+    the shrunken scan.
+
+    The inliers for every page tried are in `diagnostics["page_inliers"]`. There is always a
+    best page, even for a scan of another form, so check `diagnostics["inliers"]` too.
+    """
+    image_validator(scan, "scan")
+    names = list(pages) if pages is not None else list_pages(revision, form_name)
+    if not names:
+        raise ValueError(f"No pages packaged for {revision.value}/{form_name.value}")
+    gray = image_as_grayscale(scan)
+    if gray is None:
+        raise ValueError("Scanned image could not be converted to grayscale")
+
+    found: dict[str, AlignmentResult] = {}
+    for name in names:
+        entry = load_template_features(revision, form_name, page=name).algorithms[algorithm]
+        working = gray
+        if gray.shape[1] > entry.width:
+            height = round(gray.shape[0] * entry.width / gray.shape[1])
+            working = cv2.resize(gray, (entry.width, height), interpolation=cv2.INTER_AREA)
+        try:
+            found[name] = align_scan(working, entry)
+        except ValueError as err:
+            LOGGER.info("Could not align to %s: %s", name, err)
+    if not found:
+        raise ValueError(
+            f"Scan could not be aligned to any page of {revision.value}/{form_name.value}"
+        )
+
+    best = max(found, key=lambda name: found[name].diagnostics["inliers"])
+    found[best].diagnostics.update(
+        page=best,
+        page_inliers={
+            name: found[name].diagnostics["inliers"] if name in found else 0 for name in names
+        },
+    )
+    return best, found[best]
 
 
 # ---------------------------------------------------------------------------
