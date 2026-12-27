@@ -1919,7 +1919,7 @@
         "overrides": {}
       }
     },
-    "observer_name": {
+    "observer-name": {
       "kind": "field",
       "box": [
         48,
@@ -1928,7 +1928,7 @@
         69
       ]
     },
-    "vessel_name": {
+    "vessel-name": {
       "kind": "field",
       "box": [
         586,
@@ -1937,7 +1937,7 @@
         69
       ]
     },
-    "trip_number": {
+    "trip-id": {
       "kind": "field",
       "box": [
         1001,
@@ -1955,7 +1955,7 @@
         70
       ]
     },
-    "start_of_day": {
+    "start-of-day": {
       "kind": "grid",
       "rows": 2,
       "cols": 2,
@@ -2003,7 +2003,7 @@
         "overrides": {}
       }
     },
-    "anchored_no_school": {
+    "anchored-no-school": {
       "kind": "field",
       "box": [
         419,
@@ -2012,7 +2012,7 @@
         40
       ]
     },
-    "anchored_with_school": {
+    "anchored-with-school": {
       "kind": "field",
       "box": [
         618,
@@ -2021,7 +2021,7 @@
         40
       ]
     },
-    "free_no_school": {
+    "free-no-school": {
       "kind": "field",
       "box": [
         802,
@@ -2030,7 +2030,7 @@
         40
       ]
     },
-    "free_with_school": {
+    "free-with-school": {
       "kind": "field",
       "box": [
         928,
@@ -2039,7 +2039,7 @@
         40
       ]
     },
-    "free_school_count": {
+    "free-school-count": {
       "kind": "field",
       "box": [
         1064,
@@ -2048,7 +2048,7 @@
         40
       ]
     },
-    "gen3_event": {
+    "gen3-event": {
       "kind": "field",
       "box": [
         1117,
@@ -2057,7 +2057,7 @@
         76
       ]
     },
-    "gen3_event_page": {
+    "gen3-event-page": {
       "kind": "field",
       "box": [
         1218,

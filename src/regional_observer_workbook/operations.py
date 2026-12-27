@@ -1,11 +1,18 @@
 from __future__ import annotations
+
 import logging
+from pathlib import Path
+from typing import TYPE_CHECKING, Sequence
+
 import cv2
 import numpy as np
 import numpy.typing as npt
-from typing import Sequence
 
 from .errors import InvalidImageError
+
+if TYPE_CHECKING:
+    from .alignment import TemplateFeatures
+    from .camera_calibration import CameraCalibration
 
 
 LOGGER = logging.getLogger(__name__)
@@ -445,141 +452,66 @@ def align_to_original(
         raise ValueError("Homography is geometrically nonsensical")
 
 
-# NOTE: The function below is a work-in-progress in getting the alignment function to match a document image
-# from a camera vs. a scanner.  It sort-of works, in that we get a homography output.  Unfortunately, the boxes
-# are off.  The camera-sourced image probably requires additional processing
 def align_camera_image_to_original(
     scan: npt.NDArray[np.uint8],
     original: npt.NDArray[np.uint8],
-    max_features: int = 500,
+    max_features: int | None = None,
     keep_percent: float = 0.2,
+    *,
+    algorithm: str = "brisk",
+    template_features: TemplateFeatures | None = None,
+    calibration: CameraCalibration | None = None,
+    debug_dir: Path | None = None,
 ) -> npt.NDArray[np.uint8]:
-    if not (isinstance(scan, np.ndarray) and isinstance(original, np.ndarray)):
-        raise ValueError("scan and/or original are not NumPy NDArray objects")
+    """Align a camera-captured workbook photo to a blank form template.
 
-    # Create a function that validates an image and takes the image plus the parameter name
-    # Have it raise and include the parameter name in the exception message.
-    # Can then test the function separately and not have to worry about validation calls in testing this
-    # longer function.
-    if scan.ndim not in (2, 3):
-        raise ValueError("scan must be a 2D or 3D array")
+    Runs the multi-stage camera registration pipeline from
+    `regional_observer_workbook.alignment`:
+      0. Optional camera lens undistortion (`calibration`)
+      1. Orientation-aware 4-corner document quad detection & coarse rectification
+      2. Morphological shadow flattening + gentle CLAHE for feature detection
+      3. 4x4 spatially-bucketed BRISK/ORB Pass-1 alignment (0/90/180/270 check)
+         + Pass-2 fine homography refinement
+      4. Single composed full-resolution `warpPerspective` + shadow flattening
 
-    if original.ndim not in (2, 3):
-        raise ValueError("original must be a 2D or 3D array")
+    Pass precomputed `template_features` (from `alignment.load_template_features`)
+    to skip recomputing template keypoints/descriptors on repeated calls.
+    """
+    from .alignment import align_camera_scan, build_template_features
 
-    # TODO: Set minimum size constants
-    if scan.shape[0] < 10 or scan.shape[1] < 10:
-        raise ValueError("scan image is too small to process")
-    if original.shape[0] < 10 or original.shape[1] < 10:
-        raise ValueError("original image is too small to process")
+    image_validator(scan, "scan")
+    image_validator(original, "original")
 
-    if not np.issubdtype(scan.dtype, np.uint8):
-        raise TypeError("scan array type must be uint8 (or subtype)")
-
-    if not np.issubdtype(original.dtype, np.uint8):
-        raise TypeError("original array type must be uint8 (or subtype)")
-
-    if max_features < 4:
+    if max_features is not None and max_features < 4:
         raise ValueError("max_features must be a positive number GTE 4")
 
     if not (0 < keep_percent <= 1):
         raise ValueError("keep_percent must be a float between 0 and 1")
 
-    if int(max_features * keep_percent) < 4:
+    if max_features is not None and algorithm.lower().strip() == "orb" and int(max_features * keep_percent) < 4:
         raise ValueError(
             "max_features and keep_percent combination must allow at least 4 points to be kept"
         )
-    # NOTE: We can avoid this by ensuring that the original is stored as grayscale
-    # Presumably could also store it in npy native format to avoid the load,
-    # but that's probably not worth the disk space.
-    original_grayscale = image_as_grayscale(original)
-    if original_grayscale is None:
-        raise ValueError("Original image could not be converted to grayscale")
 
-    original_height, original_width = original_grayscale.shape
-    scan_height, scan_width = scan.shape
+    algo = algorithm.lower().strip()
+    if template_features is None:
+        bundle = build_template_features(
+            original,
+            algorithms=(algo,),
+            max_features=max_features,
+        )
+        template_entry = bundle.algorithms[algo]
+    else:
+        template_entry = template_features
 
-    scale_factor = original_width / scan_width
-
-    # If the scanned image is significantly larger than the original, resize
-    # to match scan.
-    if scale_factor <= 0.5:
-        scan = cv2.resize(scan, (original_width, original_height))
-
-    scan_grayscale = image_as_grayscale(scan)
-
-    if scan_grayscale is None:
-        raise ValueError("Scanned image could not be converted to grayscale")
-
-    scale_factor = original_width / scan_width
-    LOGGER.info(f"Scan could be scaled by {scale_factor} to match original dimensions")
-
-    # TODO: Make this an optional flag, but hard-code for now
-    scan_grayscale = cv2.GaussianBlur(scan_grayscale, (5, 5), 0)
-    # TODO: Put this behind a flag
-    # clahe = cv2.createCLAHE(clipLimit=2, tileGridSize=(8,8))
-    # scan_grayscale = clahe.apply(scan_grayscale)
-
-    # NOTE: SIFT patent expired in 2020, so could consider using it instead of ORB if needed.
-    # SURF is probably under patent until at least 2031 (Original date of filing looks like 2009, but grant is 2012 with the 12th year
-    # payment assessed in 2023)
-
-    # Use ORB to detect keypoints and extract features
-    orb = cv2.ORB_create(max_features)
-    # TODO: Test the new "make_orb_for_image" function
-    # orb = make_orb_for_image(original, max_features=max_features)
-    # At present (2025-12-28), the new function doesn't perform any better on scans captured with a camera
-    # Leaving it out while we debug other issues
-    # TODO: Check for None in both these detectAndCompute calls, raising if true
-    # TODO: Debug log kpsA/kpsB counts
-    # cv2.KeyPoint is the type of the elements in kpsA/kpsB
-
-    scan_keypoints: Sequence[cv2.KeyPoint]
-    scan_descriptors: np.ndarray
-    (scan_keypoints, scan_descriptors) = orb.detectAndCompute(scan_grayscale, None)
-    LOGGER.info(f"Number of scan keypoints detected: {len(scan_keypoints)}")
-    LOGGER.info(f"Number of scan descriptors detected: {scan_descriptors.shape[0]}")
-    # This could be computed once and stored
-    original_keypoints: Sequence[cv2.KeyPoint]
-    original_descriptors: np.ndarray
-    (original_keypoints, original_descriptors) = orb.detectAndCompute(
-        original_grayscale, None
+    result = align_camera_scan(
+        scan,
+        template_entry,
+        calibration=calibration,
+        keep_percent=keep_percent,
+        debug_dir=debug_dir,
     )
-    LOGGER.info(f"Number of original keypoints detected: {len(original_keypoints)}")
-    LOGGER.info(
-        f"Number of original descriptors detected: {original_descriptors.shape[0]}"
-    )
-
-    # AI recommends using different matcher for camera images
-    bf = cv2.DescriptorMatcher_create(cv2.DESCRIPTOR_MATCHER_BRUTEFORCE_HAMMING)
-    matches = bf.knnMatch(original_descriptors, scan_descriptors, k=2)
-
-    # TODO: Look for len(matches) == 0
-    LOGGER.info(f"Number of identified matches: {len(matches)}")
-
-    good = []
-    for m, n in matches:
-        if m.distance < 0.75 * n.distance:
-            good.append(m)
-
-    LOGGER.info(f"Good matches found: {len(good)}")
-
-    if len(good) <= 10:
-        raise ValueError("Not enough good matches to compute homography")
-
-    # Unexpectedly, the code below works:  The query index should go with the scan and the train index should go with the
-    # original.  However, changing it results in a garbage homography.
-    source_points = np.array(
-        [original_keypoints[m.queryIdx].pt for m in good], dtype=np.float32
-    ).reshape(-1, 1, 2)
-    # NOTE: This was trainIdx before, but queryIdx makes more sense given how we called knnMatch
-    destination_points = np.array(
-        [scan_keypoints[m.trainIdx].pt for m in good], dtype=np.float32
-    ).reshape(-1, 1, 2)
-
-    M, mask = cv2.findHomography(source_points, destination_points, cv2.RANSAC, 10.0)
-    aligned = cv2.warpPerspective(scan, M, (original_width, original_height))
-    return aligned
+    return result.aligned_gray
 
 
 def get_cell(
@@ -633,4 +565,52 @@ def get_cell(
             f"Bounding box third dimension must be of length 4, got {bbox.shape[2]}"
         )
     x, y, w, h = bbox[row, col]
+    return aligned_image[y : y + h, x : x + w]
+
+
+def get_field(
+    aligned_image: np.ndarray, box: Sequence[int] | np.ndarray
+) -> np.ndarray:
+    """Extract a single rectangular field crop from an aligned image.
+
+    Designed as the single-field companion to :func:`get_cell` for use with
+    :func:`~regional_observer_workbook.form_original.load_named_fields` (which
+    returns ``[x, y, w, h]`` lists) as well as single-field ``(1, 1, 4)`` arrays
+    from :func:`~regional_observer_workbook.form_original.load_bounding_boxes`.
+
+    Parameters
+    - aligned_image: np.ndarray
+        The source image (2D grayscale or 3D color) to crop from.
+    - box: Sequence[int] | np.ndarray
+        Either a 4-element ``(x, y, w, h)`` sequence/1D array or a ``(1, 1, 4)``
+        bounding-box array.
+
+    Returns
+    - np.ndarray
+        The cropped image subarray ``aligned_image[y : y + h, x : x + w]``.
+
+    Raises
+    - ValueError: if ``box`` does not have 4 coordinates or has non-positive width/height.
+    - IndexError: if the rectangle extends outside ``aligned_image``.
+    """
+    arr = np.asarray(box)
+    if arr.shape == (1, 1, 4):
+        coords = arr[0, 0]
+    elif arr.ndim == 1 and arr.shape[0] == 4:
+        coords = arr
+    else:
+        raise ValueError(
+            f"Field box must have shape (4,) or (1, 1, 4), got shape {arr.shape}"
+        )
+
+    x, y, w, h = (int(v) for v in coords)
+    if w <= 0 or h <= 0:
+        raise ValueError(f"Field box width and height must be positive, got w={w}, h={h}")
+
+    img_h, img_w = aligned_image.shape[:2]
+    if x < 0 or y < 0 or (x + w) > img_w or (y + h) > img_h:
+        raise IndexError(
+            f"Field box {(x, y, w, h)} is out of bounds for image with shape {aligned_image.shape}"
+        )
+
     return aligned_image[y : y + h, x : x + w]

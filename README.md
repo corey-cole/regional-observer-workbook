@@ -2,18 +2,11 @@
 
 ## Background
 This Python library encapsulates the logic for extracting content from SPC/FFA regional observer workbooks.
-It maintains original images and bounding boxes for forms.  It also includes logic to align scans to an original using
-OpenCV's homography capabilities.  **NOTE:**  The current version of the library only works for scanned documents.  Lens distortion from camera images prevents successful feature matching.
+It maintains blank reference form images, canonical `v2` region schemas (`page1.schema.json`), and precomputed
+ORB / half-scale BRISK template descriptors (`page1.features.json`). It also provides alignment pipelines for
+both flatbed document scans and phone-camera photos (`regional_observer_workbook.alignment`), including document
+quad rectification, shadow flattening, optional lens calibration (`regional_observer_workbook.camera_calibration`),
+and local table grid-line snapping (`snap_grid`) for curled pages.
 
 In addition to the library, there is a simple CLI utility that can perform two tasks.  The first task is to extract each unique bounding box to an image.
 The second task is to draw the bounding boxes on an aligned scan.  The capabilities are useful as examples of how to use the library as well being visual debugging aids.
-
-
-## Work-in-Progress
-
-The following items are still work in progress:
-
-* Additional form types and bounding boxes for recent purse seine observer workbooks
-* Enabling camera images
-* Evaluating the `SIFT` and `AKAZE` feature matching algorithms
-* Creating convenience methods for working with row/column bounding box definitions

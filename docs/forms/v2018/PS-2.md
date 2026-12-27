@@ -26,7 +26,7 @@ Grid regions are loaded via `load_bounding_boxes(Revision.v2018, FormName.PS2, "
 
 ## Named Fields
 
-Single fields can be loaded individually via `load_bounding_boxes(...)` using the **Region Name**, or together as attributes via `load_named_fields(Revision.v2018, FormName.PS2)` using the **Python Property**.
+Single fields can be loaded individually via `load_bounding_boxes(...)` using the **Region Name**, or together as attributes via `load_named_fields(Revision.v2018, FormName.PS2)` using the **Python Property** (hyphens normalized to underscores), and cropped with `get_field(aligned_image, box)`.
 
 | Region Name | Python Property | Type |
 | :--- | :--- | :--- |

@@ -44,6 +44,7 @@ def test_load_nonexistent_asset():
         (FormName.PS4, PS4_SAMPLING_PATTERNS, (2, 24, 4)),
         (FormName.PS4, "col-6-skj", (1, 2, 4)),
         (FormName.PS2, "positions", (23, 13, 4)),
+        (FormName.PS2, "start-of-day", (2, 2, 4)),
         (FormName.PS3, "bycatch-landings", (12, 9, 4)),
         (FormName.PS3, "species-of-special-interest", (6, 7, 4)),
     ],
@@ -75,10 +76,16 @@ def test_load_schema_and_features_integrity():
 
 
 def test_load_named_fields():
-    field_data = load_named_fields(Revision.v2018, FormName.PS4)
-    assert field_data is not None
-    assert isinstance(field_data.observer_name, list)
-    assert len(field_data.observer_name) == 4
+    for form_name in (FormName.PS2, FormName.PS3, FormName.PS4):
+        regions = list_regions(Revision.v2018, form_name)
+        assert all("_" not in name for name in regions), (
+            f"Expected kebab-case region names in {form_name.value}, got {regions}"
+        )
+        field_data = load_named_fields(Revision.v2018, form_name)
+        assert isinstance(field_data.observer_name, list)
+        assert len(field_data.observer_name) == 4
+        assert isinstance(field_data.vessel_name, list)
+        assert isinstance(field_data.trip_id, list)
     # Verify sha256 matches packaged page1.png bytes
     import importlib.resources
 
