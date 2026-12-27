@@ -1,34 +1,41 @@
-# PS-4
-
-## Description
-
-This document describes the available fields for this form and revision
+# PS-4 — Length Measurement Sampling Protocols and Data
 
 {% set form = load_form_data("2018", "PS-4") %}
-
 {% import 'renderers.md' as tables %}
 
-{% set table_rows %}
+{% set grid_rows %}
+{{ tables.render_grid_table(form) }}
+{% endset %}
+
+{% set field_rows %}
 {{ tables.render_field_table(form) }}
 {% endset %}
 
-This form has four "cellular" bounding boxes:
+## Description
 
-`sampling-patterns` is the 24x2 table containing brail fullness and samples per brail.
-`sample-data` is the species and length data.
-`column-totals` is the count/sum-of-lengths data that appears directly under the sample data.
-`page-totals` is the calculation of average length by species at the bottom of the form.
+This document describes the grid and single-field regions defined in `2018/PS-4/page1.schema.json`
+({{ form.image.width }} × {{ form.image.height }} px @ {{ form.image.dpi }} DPI, portrait).
 
-Note that all forms are accessed by row and column, and that both row and column start at zero rather than one.
-For example, this means that the species code and length in box 1 are access as cell 0 and cell 1 in row 0.
-Box 2 is cell 1 and cell 1 in row 1, while box 21 is cell 2 and cell 3 in row 0.
+## Grid Regions
 
-The `brail_tallies` bounding boxes are unique on this form in that they are subtractive.  The box for an
-individual tally field also includes the entire box for the associated count.  When performing OCR,
-it may be a requirement to either focus on `count` or ensure that the `count` field is erased prior to
-performing OCR on the `tally` field.
+Grid regions are loaded via `load_bounding_boxes(Revision.v2018, FormName.PS4, "<region-name>")` as `(rows, cols, 4)` `int64` arrays of `[x, y, w, h]` pixel coordinates:
 
-The table below describes the named fields available from the `load_named_fields` call.
-| Property Name | Type |
-| :--- | :--- |
-{{ table_rows.strip() }}
+- `sample-data` (`20 × 12`): species code and length measurement pairs across 6 column-pairs (120 samples per page).
+- `sampling-patterns` (`2 × 24`): row `0` holds brail fullness codes and row `1` holds samples per brail across 24 brails.
+- `col-1-skj` through `col-6-bet` (18 grids, each `1 × 2` with columns `count`, `sum`): per-column species checksum rows directly below `sample-data`.
+    - *Rev. 2018 print note:* The printed blank omits the vertical divider between `count` and `sum` in `col-6-skj`, `col-6-yft`, and `col-6-bet`; these boxes are split at `x = 1109` (aligned with the species/length divider directly above in `sample-data`).
+- `page-totals` (`4 × 12`): page-level summary calculations at the bottom of the form.
+
+All grids use 0-based `(row, col)` indexing. In `sample-data`, box 1 is `(0, 0)` (species) and `(0, 1)` (length), box 2 is `(1, 0)` and `(1, 1)`, and box 21 is `(0, 2)` and `(0, 3)`.
+
+| Region Name | Dimensions | Column Labels |
+| :--- | :--- | :--- |
+{{ grid_rows.strip() }}
+
+## Named Fields
+
+Single fields can be loaded individually via `load_bounding_boxes(...)` using the **Region Name**, or together as attributes via `load_named_fields(Revision.v2018, FormName.PS4)` using the **Python Property** (hyphens normalized to underscores).
+
+| Region Name | Python Property | Type |
+| :--- | :--- | :--- |
+{{ field_rows.strip() }}
