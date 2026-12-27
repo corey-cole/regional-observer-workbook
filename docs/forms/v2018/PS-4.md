@@ -34,7 +34,7 @@ All grids use 0-based `(row, col)` indexing. In `sample-data`, box 1 is `(0, 0)`
 
 ## Named Fields
 
-Single fields can be loaded individually via `load_bounding_boxes(...)` using the **Region Name**, or together as attributes via `load_named_fields(Revision.v2018, FormName.PS4)` using the **Python Property** (hyphens normalized to underscores).
+Single fields can be loaded individually via `load_bounding_boxes(...)` using the **Region Name**, or together as attributes via `load_named_fields(Revision.v2018, FormName.PS4)` using the **Python Property** (hyphens normalized to underscores), and cropped with `get_field(aligned_image, box)`.
 
 | Region Name | Python Property | Type |
 | :--- | :--- | :--- |
