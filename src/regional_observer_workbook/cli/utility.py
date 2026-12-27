@@ -1,4 +1,5 @@
 import argparse
+from importlib.metadata import version as package_version
 import logging
 import os
 from regional_observer_workbook.consts import (
@@ -123,11 +124,10 @@ def main() -> None:
         default=0.2,
         help="The percentage of features to keep during alignment",
     )
-    # TODO: After we get CI/CD working, get this dynamically
     parser.add_argument(
         "--version",
         action="version",
-        version="Regional Observer Workbook Utility 1.0.0",
+        version=f"Regional Observer Workbook Utility {package_version('regional-observer-workbook')}",
     )
     args = parser.parse_args()
     bbox_grid = load_bounding_boxes(

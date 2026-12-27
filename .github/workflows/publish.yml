@@ -15,20 +15,23 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
+        with:
+          # Full history and tags are required for hatch-vcs versioning
+          fetch-depth: 0
+          persist-credentials: false
 
       # Installs uv and Python 3.12
       - name: Install uv
-        uses: astral-sh/setup-uv@v4
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: "3.12"
-          enable-cache: true
 
-      # 'uv build' automatically detects your build backend 
+      # 'uv build' automatically detects your build backend
       # and places the wheel/sdist into the 'dist/' folder
       - name: Build package
         run: uv build
 
       # Uses the official PyPA action to upload the contents of 'dist/'
       - name: Publish package distributions to PyPI
-        uses: pypa/gh-action-pypi-publish@release/v1
+        uses: pypa/gh-action-pypi-publish@v1.14.3

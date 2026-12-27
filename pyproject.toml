@@ -1,6 +1,6 @@
 [project]
 name = "regional-observer-workbook"
-version = "0.3.0"
+dynamic = ["version"]
 description = "Library for working with scans of SPC/FFA regional observer workbooks"
 readme = "README.md"
 license = "MIT"
@@ -9,14 +9,14 @@ authors = [
     { name = "Corey Cole", email = "3700879+corey-cole@users.noreply.github.com" }
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
+    "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.12",
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "opencv-python-headless>=4.12.0.88",
+    "opencv-python-headless>=4.12.0.88,<5",
     "pillow>=12.0.0",
 ]
 
@@ -27,8 +27,14 @@ form-extract-cli = "regional_observer_workbook.cli.utility:main"
 plugins = ["numpy.typing.mypy_plugin"]
 
 [build-system]
-requires = ["uv_build>=0.9.13,<0.10.0"]
-build-backend = "uv_build"
+requires = ["hatchling>=1.27", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+source = "vcs"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/regional_observer_workbook"]
 
 # opencv-stubs silence annoying errors like 'cv2.ORB_create' not being valid
 [dependency-groups]
@@ -38,6 +44,3 @@ dev = [
     "ruff>=0.14.7",
 ]
 
-# Commented out until we determine it's required
-#[tool.uv.build-backend]
-#source-include = ["src/regional_observer_workbook/assets/**/*.npy]
