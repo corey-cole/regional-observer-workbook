@@ -1,0 +1,80 @@
+{
+  "word": "form-code-1",
+  "bits": 256,
+  "min_likeness": 0.32,
+  "min_lead": 0.14,
+  "forms": [
+    {
+      "form": "GEN-1",
+      "part": "main",
+      "tall": false,
+      "code": "869873b56b4ed6332aa2249f8ef5530e1e3870d4694753422fd6ba48d2836e99"
+    },
+    {
+      "form": "GEN-2",
+      "part": "main",
+      "tall": true,
+      "code": "87897206e60a453da50824cbe9b85e4fedf872d74bc4674fa4d1bb5c0b206215"
+    },
+    {
+      "form": "GEN-3",
+      "part": null,
+      "tall": true,
+      "code": "fb61780ac92440bdb299343f6d9a458524f1cd514a55e1a383edb7348c60b2a1"
+    },
+    {
+      "form": "GEN-5",
+      "part": "fad",
+      "tall": false,
+      "code": "3d7d4191944d27f4962f40a6b0db037804b09a4b1cb0079dc686180cd8a76f0c"
+    },
+    {
+      "form": "GEN-6",
+      "part": null,
+      "tall": true,
+      "code": "31fcf6b27623579b6f88ed93f87539e67db5e654c9af4d5ff70d54c969c1c72a"
+    },
+    {
+      "form": "PS-1",
+      "part": "instructions",
+      "tall": true,
+      "code": "40bc0e4af3e5ddab27b80c05524de7c476f894790ddea8776aa549d80a91229a"
+    },
+    {
+      "form": "PS-1",
+      "part": "pg1",
+      "tall": true,
+      "code": "fec3e8c8c89bcbe938b9903d29dc32a3b8183763ca047597a6de95ad8d88fe0d"
+    },
+    {
+      "form": "PS-1",
+      "part": "pg2",
+      "tall": true,
+      "code": "5335fa6143314b95654826b3b8aded05013952fd2f42e8faf813ebd0ce442637"
+    },
+    {
+      "form": "PS-2",
+      "part": null,
+      "tall": false,
+      "code": "848974a6ef089c1781a7bfdaae78554935cd225579ef430b26dcbafa42c0fe68"
+    },
+    {
+      "form": "PS-3",
+      "part": null,
+      "tall": true,
+      "code": "fce02c55f3cdbc29305834bc59fc17401309a077fe76211fa6cc013c008dd35f"
+    },
+    {
+      "form": "PS-4",
+      "part": null,
+      "tall": true,
+      "code": "26e9ea62eb2b169df4cc2c35a83f424fc09d9cf7d94361bdaceb8410afe4742f"
+    },
+    {
+      "form": "PS-5",
+      "part": "pg1",
+      "tall": false,
+      "code": "05b037b86c5b0ddf2fa2b99f8e61034e0f603254206f59487e8496db42626c8a"
+    }
+  ]
+}

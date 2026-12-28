@@ -13,3 +13,5 @@ The second task is to draw the bounding boxes on an aligned scan.  The capabilit
 
 The 2007 PS-2 and PS-4 are included as well as the 2018 forms. No original of those is available, so their blanks are
 drawn from lists of the printed lines and words in `tools/blanks/` by `tools/build_blank.py`.
+
+`regional_observer_workbook.identify` tells which form a scanned page is, for the forms printed around 2007.
