@@ -18,6 +18,7 @@ from regional_observer_workbook.form_original import (
     load,
     load_bounding_boxes,
     load_features,
+    load_named_fields,
     load_schema,
 )
 
@@ -81,6 +82,7 @@ def test_boxes_are_inside_the_page(form, page):
         (FormName.PS4, "page-totals", (4, 12, 4)),
         (FormName.PS4, "col-1-skj", (1, 2, 4)),
         (FormName.PS4, "col-6-bet", (1, 2, 4)),
+        (FormName.PS4, "sampling-patterns", (2, 30, 4)),
     ],
 )
 def test_every_printing_has_the_same_cells(form, region, shape):
@@ -88,14 +90,20 @@ def test_every_printing_has_the_same_cells(form, region, shape):
         assert (
             load_bounding_boxes(Revision.v2007, form, region, page=page).shape == shape
         )
-        assert list_regions(Revision.v2007, form, page=page) == list_regions(
-            Revision.v2007, form
-        )
 
 
-def test_ps4_names_match_2018():
-    regions_2018 = set(list_regions(Revision.v2018, FormName.PS4))
-    assert set(list_regions(Revision.v2007, FormName.PS4)) <= regions_2018
+def test_names_match_2018():
+    for form, page in PAGES:
+        names = set(list_regions(Revision.v2007, form, page=page))
+        only_2007 = {"measuring-instrument"} if form == FormName.PS4 else set()
+        assert names - set(list_regions(Revision.v2018, form)) == only_2007
+
+
+@pytest.mark.parametrize(("form", "page"), PAGES)
+def test_named_fields_load(form, page):
+    fields = load_named_fields(Revision.v2007, form, page=page)
+    assert len(fields.observer_name) == 4
+    assert len(fields.trip_id) == 4
 
 
 def test_ps2_log_has_two_more_columns_than_2018():
@@ -109,15 +117,25 @@ def test_ps2_log_has_two_more_columns_than_2018():
 
 
 @pytest.mark.parametrize(("form", "page"), PAGES)
-def test_schema_matches_the_blank_it_was_built_from(form, page):
+def test_rebuilding_a_blank_keeps_its_regions(form, page, tmp_path):
     found = importlib.util.spec_from_file_location(
         "build_blank", ROOT / "tools" / "build_blank.py"
     )
     tool = importlib.util.module_from_spec(found)
     found.loader.exec_module(tool)
+    if not tool.FONTS.is_dir():
+        pytest.skip("needs the Liberation fonts")
+    folder = tmp_path / "2007" / form.value
+    folder.mkdir(parents=True)
+    before = load_schema(Revision.v2007, form, page=page)
+    (folder / f"{page}.schema.json").write_text(json.dumps(before), encoding="utf-8")
+
     path = ROOT / "tools" / "blanks" / "2007" / form.value / f"{page}.json"
-    spec = json.loads(path.read_text(encoding="utf-8"))
-    assert tool.regions(spec) == load_schema(Revision.v2007, form, page=page)["regions"]
+    png = tool.build(path, assets=tmp_path)
+
+    after = json.loads((folder / f"{page}.schema.json").read_text(encoding="utf-8"))
+    assert after["regions"] == before["regions"]
+    assert after["image"]["sha256"] == hashlib.sha256(png.read_bytes()).hexdigest()
 
 
 @pytest.mark.parametrize("dpi", [150, 200])

@@ -7,6 +7,10 @@
 {{ tables.render_grid_table(form) }}
 {% endset %}
 
+{% set field_rows %}
+{{ tables.render_field_table(form) }}
+{% endset %}
+
 ## Description
 
 This document describes the regions defined in `2007/PS-2/page1.schema.json` and its other printings
@@ -54,9 +58,17 @@ All grids use 0-based `(row, col)` indexing, and have the names used for the 201
 | :--- | :--- | :--- |
 {{ grid_rows.strip() }}
 
+## Named Fields
+
+Load them together with `load_named_fields(Revision.v2007, FormName.PS2, page=page)`, or one at a time by region name with
+`load_bounding_boxes`. The names are the same as in 2018.
+
+| Region Name | Python Property | Type |
+| :--- | :--- | :--- |
+{{ field_rows.strip() }}
+
 ## Differences from 2018
 
 - `positions` has two more columns, `fad` and `buoy`, before `comments`. So `comments` is column 14, not 12.
 - `start-of-day` is the same: ship's date and time, then UTC date and time.
 - The 2018 form adds activity codes 17 and 18.
-- **Not defined yet:** the header and the boxes under the log, so `load_named_fields` returns nothing.

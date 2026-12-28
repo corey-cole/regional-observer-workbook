@@ -3,7 +3,8 @@
 For editions with no original to render. Each `tools/blanks/<revision>/<form>/<page>.json`
 says where the printed lines and labels are, and where the tables' cells are. This writes the
 three files the library loads for that page: `<page>.png`, `<page>.schema.json` and
-`<page>.features.json`.
+`<page>.features.json`. Only the tables' regions come from the list. If the page already has a
+schema, its regions are kept as they are, so fields added in Form Template Studio aren't lost.
 
     uv run python tools/build_blank.py            # every blank
     uv run python tools/build_blank.py 2007/PS-4  # one form
@@ -162,24 +163,25 @@ def build(path: Path, assets: Path = ASSETS, fonts: Path = FONTS) -> Path:
     png = out / f"{page}.png"
     Image.fromarray(blank).save(png, optimize=True)
     digest = hashlib.sha256(png.read_bytes()).hexdigest()
-    schema = {
+    schema_file = out / f"{page}.schema.json"
+    schema: dict[str, Any] = {
         "schemaVersion": 2,
         "revision": revision,
         "form": form,
         "page": page,
         "title": TITLES[form],
-        "image": {
-            "file": png.name,
-            "width": blank.shape[1],
-            "height": blank.shape[0],
-            "dpi": DPI,
-            "sha256": digest,
-        },
         "regions": regions(spec),
     }
-    (out / f"{page}.schema.json").write_text(
-        json.dumps(schema, indent=1) + "\n", encoding="utf-8"
-    )
+    if schema_file.exists():  # regions added or moved by hand since are kept
+        schema = json.loads(schema_file.read_text(encoding="utf-8"))
+    schema["image"] = {
+        "file": png.name,
+        "width": blank.shape[1],
+        "height": blank.shape[0],
+        "dpi": DPI,
+        "sha256": digest,
+    }
+    schema_file.write_text(json.dumps(schema, indent=2) + "\n", encoding="utf-8")
 
     features = out / f"{page}.features.json"
     bundle = build_template_features(

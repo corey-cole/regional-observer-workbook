@@ -7,6 +7,10 @@
 {{ tables.render_grid_table(form) }}
 {% endset %}
 
+{% set field_rows %}
+{{ tables.render_field_table(load_form_data("2007", "PS-4", "page1-b")) }}
+{% endset %}
+
 ## Description
 
 This document describes the regions defined in `2007/PS-4/page1.schema.json` and its other printings
@@ -50,9 +54,21 @@ All grids use 0-based `(row, col)` indexing, and have the names used for the 201
 | :--- | :--- | :--- |
 {{ grid_rows.strip() }}
 
+## Named Fields
+
+Load them together with `load_named_fields(Revision.v2007, FormName.PS4, page=page)`, or one at a time by region name with
+`load_bounding_boxes`. `forms-for-sample` and `sample-type-other` are only defined for `page1-b`; on `page1` the
+circles are printed over that part of the form.
+
+| Region Name | Python Property | Type |
+| :--- | :--- | :--- |
+{{ field_rows.strip() }}
+
 ## Differences from 2018
 
 - `sample-data`, `page-totals` and `col-1-skj` through `col-6-bet` have the same shape and meaning.
-- **Not defined yet:** the header, sampling details and brail pattern, so `load_named_fields` returns nothing. They can't be
-  copied from 2018: the set's date is written day, month, year; there are 30 brail columns, not 24; and the sample type is
-  "normal" or "other", not grab, spill or other.
+- `sampling-patterns` has 30 brail columns, not 24.
+- The set's date is written day, month, year.
+- The sample type is "normal" or "other", not grab, spill or other, so the spill and sampled brail fields don't exist.
+  `grab-count` is the target number of samples from each brail.
+- `measuring-instrument` is one written answer, in place of the 2018 tick boxes.
