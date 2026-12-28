@@ -614,3 +614,191 @@ def get_field(
         )
 
     return aligned_image[y : y + h, x : x + w]
+
+
+def has_ink(
+    crop: np.ndarray,
+    *,
+    border_margin: int = 0,
+    min_dark_pixels: int = 12,
+    contrast_delta: float = 45.0,
+    max_ink_gray: float = 200.0,
+    min_peak_contrast: float = 70.0,
+) -> bool:
+    """Detect whether an image crop contains meaningful dark ink above paper background.
+
+    Uses a background-relative percentile threshold (never global Otsu) so blank
+    paper grain and light scanner noise are not falsely split into foreground ink.
+    Designed for crops that are already free of pre-printed form text/borders
+    (or masked beforehand). For raw crops that still contain pre-printed labels,
+    borders, or row numbers, use :func:`has_handwriting`.
+
+    Parameters
+    - crop: np.ndarray
+        2D grayscale or 3D color image crop to inspect.
+    - border_margin: int, optional (default 0)
+        Optional number of pixels to trim from each edge before analysis (applied
+        only when the crop is larger than ``2 * border_margin + 2`` in both axes).
+    - min_dark_pixels: int, optional (default 12)
+        Minimum number of dark pixels below the background-relative ink threshold.
+    - contrast_delta: float, optional (default 45.0)
+        Minimum gray-level drop below the 90th-percentile background to count as ink.
+    - max_ink_gray: float, optional (default 200.0)
+        Absolute upper gray-level ceiling for ink pixels.
+    - min_peak_contrast: float, optional (default 70.0)
+        Minimum peak contrast ``bg - min_gray`` required to reject faint smudges.
+
+    Returns
+    - bool
+        ``True`` if dark ink meeting both pixel-count and peak-contrast thresholds
+        is present, ``False`` otherwise.
+    """
+    gray = image_as_grayscale(crop)
+    if gray is None or gray.size == 0:
+        return False
+
+    h, w = gray.shape[:2]
+    if border_margin > 0 and h > 2 * border_margin + 2 and w > 2 * border_margin + 2:
+        gray = gray[border_margin : h - border_margin, border_margin : w - border_margin]
+
+    bg = float(np.percentile(gray, 90))
+    ink_thresh = min(max_ink_gray, bg - contrast_delta)
+    dark_mask = gray < ink_thresh
+    if int(dark_mask.sum()) < min_dark_pixels:
+        return False
+    return (bg - float(gray.min())) >= min_peak_contrast
+
+
+def has_handwriting(
+    image: np.ndarray,
+    template: np.ndarray,
+    box: Sequence[int] | np.ndarray | None = None,
+    *,
+    border_margin: int = 3,
+    template_dilation: int = 7,
+    template_contrast_delta: float = 35.0,
+    contrast_delta: float = 45.0,
+    max_ink_gray: float = 200.0,
+    min_peak_contrast: float = 70.0,
+    min_dark_pixels: int = 12,
+    min_component_area: int = 6,
+) -> bool:
+    """Detect handwritten ink by masking out pre-printed ink from the blank template.
+
+    Compares an aligned scan against the corresponding blank form original
+    (loaded via :func:`~regional_observer_workbook.form_original.load`). Dark
+    pixels on the blank template (pre-printed labels, box borders, and row
+    numbers) are dilated before trimming ``border_margin`` to absorb small
+    registration jitter, then excluded from the scan's dark-ink mask. Remaining
+    connected components are filtered to reject tiny edge specks, faint smudges,
+    and thin border-hugging rule slivers.
+
+    Accepts either:
+    - full aligned/template pages together with a ``box`` (from
+      :func:`~regional_observer_workbook.form_original.load_named_fields` or
+      :func:`~regional_observer_workbook.form_original.load_bounding_boxes`), or
+    - already-cropped matching regions (from :func:`get_field` or :func:`get_cell`)
+      when ``box`` is ``None``.
+
+    Parameters
+    - image: np.ndarray
+        Aligned scan image (full page when ``box`` is set, or a pre-cropped region).
+    - template: np.ndarray
+        Blank original template image matching ``image`` in coordinates/shape.
+    - box: Sequence[int] | np.ndarray | None, optional (default None)
+        Optional ``(x, y, w, h)`` or ``(1, 1, 4)`` box to extract via
+        :func:`get_field` from both ``image`` and ``template``.
+    - border_margin: int, optional (default 3)
+        Pixels trimmed from each edge after dilating the template ink mask.
+    - template_dilation: int, optional (default 7)
+        Elliptical dilation kernel diameter (pixels) applied to blank template ink
+        to tolerate alignment jitter (e.g., 7 px absorbs ~3 px shifts).
+    - template_contrast_delta: float, optional (default 35.0)
+        Gray-level drop below template background identifying pre-printed ink.
+    - contrast_delta: float, optional (default 45.0)
+        Gray-level drop below scan background identifying candidate dark pixels.
+    - max_ink_gray: float, optional (default 200.0)
+        Absolute upper gray-level ceiling for candidate handwriting pixels.
+    - min_peak_contrast: float, optional (default 70.0)
+        Minimum peak contrast ``bg - min_gray`` per connected component.
+    - min_dark_pixels: int, optional (default 12)
+        Minimum total pixels across surviving handwriting components.
+    - min_component_area: int, optional (default 6)
+        Minimum pixel area for an individual connected component to survive.
+
+    Returns
+    - bool
+        ``True`` if non-template handwritten ink is detected, ``False`` otherwise.
+
+    Raises
+    - ValueError: if ``image`` and ``template`` crops do not have the same 2D shape.
+    """
+    if box is not None:
+        crop = get_field(image, box)
+        template_crop = get_field(template, box)
+    else:
+        crop = image
+        template_crop = template
+
+    gray = image_as_grayscale(crop)
+    tmpl = image_as_grayscale(template_crop)
+    if gray is None or tmpl is None or gray.size == 0 or tmpl.size == 0:
+        return False
+    if gray.shape != tmpl.shape:
+        raise ValueError(
+            f"Crop shape {gray.shape} must match template shape {tmpl.shape}"
+        )
+
+    # Identify pre-printed ink on the untrimmed template crop first so box borders
+    # along the crop perimeter dilate inward and absorb ±jitter shifts.
+    t_bg = float(np.percentile(tmpl, 90))
+    t_ink = (tmpl < min(220.0, t_bg - template_contrast_delta)).astype(np.uint8)
+    t_ink[0, :] = 1
+    t_ink[-1, :] = 1
+    t_ink[:, 0] = 1
+    t_ink[:, -1] = 1
+    if template_dilation > 1:
+        kernel = cv2.getStructuringElement(
+            cv2.MORPH_ELLIPSE, (template_dilation, template_dilation)
+        )
+        t_mask = cv2.dilate(t_ink, kernel)
+    else:
+        t_mask = t_ink
+
+    h, w = gray.shape[:2]
+    if border_margin > 0 and h > 2 * border_margin + 2 and w > 2 * border_margin + 2:
+        gray = gray[border_margin : h - border_margin, border_margin : w - border_margin]
+        t_mask = t_mask[
+            border_margin : h - border_margin, border_margin : w - border_margin
+        ]
+
+    gh, gw = gray.shape[:2]
+    bg = float(np.percentile(gray, 90))
+    ink_thresh = min(max_ink_gray, bg - contrast_delta)
+    cand = ((gray < ink_thresh) & (t_mask == 0)).astype(np.uint8)
+
+    n_lbl, labels, stats, _ = cv2.connectedComponentsWithStats(cand, connectivity=8)
+    kept_px = 0
+    for idx in range(1, n_lbl):
+        x = int(stats[idx, cv2.CC_STAT_LEFT])
+        y = int(stats[idx, cv2.CC_STAT_TOP])
+        cw = int(stats[idx, cv2.CC_STAT_WIDTH])
+        ch = int(stats[idx, cv2.CC_STAT_HEIGHT])
+        area = int(stats[idx, cv2.CC_STAT_AREA])
+        if area < min_component_area:
+            continue
+        # Reject thin shifted box-border slivers hugging the cropped perimeter.
+        touches_tb = y <= 1 or (y + ch) >= gh - 1
+        touches_lr = x <= 1 or (x + cw) >= gw - 1
+        if touches_tb and ch <= 5 and cw >= 5 * ch:
+            continue
+        if touches_lr and cw <= 5 and ch >= 5 * cw:
+            continue
+        if (bg - float(gray[labels == idx].min())) < min_peak_contrast:
+            continue
+        kept_px += area
+        if kept_px >= min_dark_pixels:
+            return True
+
+    return False
+
