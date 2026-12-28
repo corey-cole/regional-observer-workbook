@@ -2,6 +2,7 @@ from enum import StrEnum, auto
 
 
 class Revision(StrEnum):
+    v2007 = "2007"
     v2018 = "2018"
     UNKNOWN = auto()
 

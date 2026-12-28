@@ -2,6 +2,7 @@ import argparse
 from importlib.metadata import version as package_version
 import logging
 import os
+from regional_observer_workbook.alignment import align_to_best_page
 from regional_observer_workbook.consts import (
     FormName,
     Revision,
@@ -106,6 +107,11 @@ def main() -> None:
         default="sample-data",
     )
     parser.add_argument(
+        "--page",
+        default="page1",
+        help="The page, or printing of it, such as page1-b; 'auto' picks the best match",
+    )
+    parser.add_argument(
         "--output-dir",
         default=".",
     )
@@ -130,25 +136,31 @@ def main() -> None:
         version=f"Regional Observer Workbook Utility {package_version('regional-observer-workbook')}",
     )
     args = parser.parse_args()
-    bbox_grid = load_bounding_boxes(
-        revision=args.revision,
-        form_name=args.form_name,
-        bbox_name=args.bounding_box_name,
-    )
-    LOGGER.info(f"Loaded bounding box with shape {bbox_grid.shape}")
-    original = load(revision=args.revision, form_name=args.form_name)
     scan_image = cv2.imread(args.scan)
     scan_image = image_as_grayscale(scan_image)
     if scan_image is None:
         raise ValueError(f"Unable to load image from file {args.scan}")
-    # TODO: Create args for max_features and keep_percent
     LOGGER.info("Aligning image to original")
-    scan_image = align_to_original(
-        scan_image,
-        original,
-        max_features=args.max_features,
-        keep_percent=args.keep_percent,
+    page = args.page
+    if page == "auto":
+        page, result = align_to_best_page(scan_image, args.revision, args.form_name)
+        scan_image = result.aligned_gray
+        LOGGER.info("Best match is %s: %s", page, result.diagnostics["page_inliers"])
+    else:
+        original = load(revision=args.revision, form_name=args.form_name, page=page)
+        scan_image = align_to_original(
+            scan_image,
+            original,
+            max_features=args.max_features,
+            keep_percent=args.keep_percent,
+        )
+    bbox_grid = load_bounding_boxes(
+        revision=args.revision,
+        form_name=args.form_name,
+        bbox_name=args.bounding_box_name,
+        page=page,
     )
+    LOGGER.info(f"Loaded bounding box with shape {bbox_grid.shape}")
     if args.activity == "show-bounding-boxes":
         base_name = args.base_name or "aligned-with-bboxes"
         # There are smarter ways of doing this, but this is okay for a trivial utility
