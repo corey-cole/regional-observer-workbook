@@ -5,7 +5,14 @@ from regional_observer_workbook.form_original import (
     load_bounding_boxes,
     load_named_fields,
 )
-from regional_observer_workbook.operations import get_cell, get_field, image_validator
+from regional_observer_workbook.operations import (
+    get_cell,
+    get_field,
+    has_handwriting,
+    has_ink,
+    image_validator,
+)
+import cv2
 import numpy as np
 import pytest
 
@@ -122,4 +129,141 @@ class TestGetField:
         img = np.zeros((100, 100), dtype=np.uint8)
         with pytest.raises(IndexError):
             get_field(img, oob_box)
+
+
+class TestHasInk:
+    """Tests for the standalone background-relative has_ink helper."""
+
+    def test_blank_and_noisy_paper_returns_false(self):
+        rng = np.random.default_rng(42)
+        paper = np.clip(rng.normal(242, 6, size=(40, 120)), 0, 255).astype(np.uint8)
+        assert has_ink(paper) is False
+        assert has_ink(np.empty((0, 0), dtype=np.uint8)) is False
+
+    def test_faint_smudge_and_dust_speck_return_false(self):
+        # Faint smudge (contrast ~55 < 70)
+        smudge = np.full((40, 120), 245, dtype=np.uint8)
+        smudge[10:25, 30:60] = 190
+        assert has_ink(smudge) is False
+
+        # Tiny 3x3 dust speck (9 px < 12)
+        speck = np.full((40, 120), 245, dtype=np.uint8)
+        speck[15:18, 40:43] = 20
+        assert has_ink(speck) is False
+
+    def test_dark_stroke_grayscale_and_bgr_returns_true(self):
+        crop = np.full((40, 120), 245, dtype=np.uint8)
+        cv2.line(crop, (20, 10), (35, 30), 40, thickness=2)
+        assert has_ink(crop) is True
+        assert has_ink(cv2.cvtColor(crop, cv2.COLOR_GRAY2BGR)) is True
+
+    def test_border_margin_ignores_outer_frame(self):
+        framed = np.full((40, 120), 245, dtype=np.uint8)
+        framed[:2, :] = 20
+        framed[-2:, :] = 20
+        framed[:, :2] = 20
+        framed[:, -2:] = 20
+        assert has_ink(framed, border_margin=0) is True
+        assert has_ink(framed, border_margin=3) is False
+
+
+class TestHasHandwriting:
+    """Tests for the template-aware has_handwriting helper."""
+
+    @pytest.mark.parametrize("shift", [(0, 0), (2, 1), (-2, 2), (3, -2)])
+    def test_blank_ps4_fields_and_sample_cells_resist_jitter(self, shift):
+        tmpl = load(Revision.v2018, FormName.PS4)
+        fields = load_named_fields(Revision.v2018, FormName.PS4)
+        sample_bboxes = load_bounding_boxes(Revision.v2018, FormName.PS4, "sample-data")
+
+        dx, dy = shift
+        M = np.float32([[1, 0, dx], [0, 1, dy]])
+        shifted = cv2.warpAffine(
+            tmpl, M, (tmpl.shape[1], tmpl.shape[0]), borderValue=(255, 255, 255)
+        )
+
+        for box in (
+            fields.observer_name,
+            fields.vessel_name,
+            fields.trip_id,
+            fields.page,
+            fields.sampling_protocol_comments,
+        ):
+            assert has_handwriting(shifted, tmpl, box) is False
+
+        # Every blank sample-data cell (including pre-printed row numbers) stays False
+        for row in range(sample_bboxes.shape[0]):
+            for col in range(sample_bboxes.shape[1]):
+                assert (
+                    has_handwriting(
+                        get_cell(row, col, shifted, sample_bboxes),
+                        get_cell(row, col, tmpl, sample_bboxes),
+                    )
+                    is False
+                )
+
+    def test_blank_ps2_fields_return_false_under_shift(self):
+        ps2 = load(Revision.v2018, FormName.PS2)
+        ps2_fields = load_named_fields(Revision.v2018, FormName.PS2)
+        M = np.float32([[1, 0, -2], [0, 1, 2]])
+        shifted = cv2.warpAffine(
+            ps2, M, (ps2.shape[1], ps2.shape[0]), borderValue=(255, 255, 255)
+        )
+        for box in vars(ps2_fields).values():
+            if isinstance(box, list) and len(box) == 4:
+                assert has_handwriting(shifted, ps2, box) is False
+
+    def test_detects_handwriting_via_box_and_precrop_modes(self):
+        tmpl = load(Revision.v2018, FormName.PS4)
+        fields = load_named_fields(Revision.v2018, FormName.PS4)
+        annotated = tmpl.copy()
+
+        # Write synthetic handwriting inside observer-name and comments
+        x, y, w, h = fields.observer_name
+        cv2.putText(
+            annotated,
+            "J. DOE",
+            (x + 20, y + h - 8),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            0.7,
+            (25, 25, 25),
+            2,
+            cv2.LINE_AA,
+        )
+        cx, cy, cw, ch = fields.sampling_protocol_comments
+        cv2.putText(
+            annotated,
+            "OK",
+            (cx + 30, cy + 45),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            0.7,
+            (25, 25, 25),
+            2,
+            cv2.LINE_AA,
+        )
+
+        assert has_handwriting(annotated, tmpl, fields.observer_name) is True
+        assert (
+            has_handwriting(
+                get_field(annotated, fields.observer_name),
+                get_field(tmpl, fields.observer_name),
+            )
+            is True
+        )
+        assert has_handwriting(annotated, tmpl, fields.sampling_protocol_comments) is True
+        assert has_handwriting(annotated, tmpl, fields.vessel_name) is False
+
+    def test_rejects_shifted_edge_border_sliver(self):
+        tmpl = np.full((50, 300), 250, dtype=np.uint8)
+        scan = tmpl.copy()
+        # Simulate a 3 px tall box-border line shifted inward at the bottom edge
+        scan[43:46, 10:200] = 60
+        assert has_handwriting(scan, tmpl) is False
+
+    def test_mismatched_shapes_raise_value_error(self):
+        a = np.full((30, 80), 250, dtype=np.uint8)
+        b = np.full((30, 81), 250, dtype=np.uint8)
+        with pytest.raises(ValueError, match="must match template shape"):
+            has_handwriting(a, b)
+
 
