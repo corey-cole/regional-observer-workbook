@@ -3,8 +3,9 @@
 For editions with no original to render. Each `tools/blanks/<revision>/<form>/<page>.json`
 says where the printed lines and labels are, and where the tables' cells are. This writes the
 three files the library loads for that page: `<page>.png`, `<page>.schema.json` and
-`<page>.features.json`. Only the tables' regions come from the list. If the page already has a
-schema, its regions are kept as they are, so fields added in Form Template Studio aren't lost.
+`<page>.features.json`. Only the tables' regions come from the list, and the single fields if it
+has any. If the page already has a schema, its regions are kept as they are, so fields added in
+Form Template Studio aren't lost.
 
     uv run python tools/build_blank.py            # every blank
     uv run python tools/build_blank.py 2007/PS-4  # one form
@@ -39,7 +40,9 @@ DPI = 150
 SIZES = {"portrait": (1240, 1754), "landscape": (1754, 1240)}
 
 TITLES = {
+    "PS-1": "General Information",
     "PS-2": "Daily Log",
+    "PS-3": "Set Details",
     "PS-4": "Length measurement",
 }
 LOG_COLUMNS = [
@@ -122,12 +125,40 @@ def _grid(
     return {**region, "grid": boxes}
 
 
+def _field(box: list[float], dpi: int) -> dict[str, Any]:
+    x0, y0, x1, y1 = (round(v * DPI / dpi) for v in box)
+    return {"kind": "field", "box": [x0, y0, x1 - x0, y1 - y0]}
+
+
 def regions(spec: dict[str, Any]) -> dict[str, Any]:
-    """The form's regions, named as in the 2018 edition."""
+    """The form's regions, named as in the 2018 edition where that has them."""
     tables = {
         name: _boxes(t["rows"], t["cols"], spec["dpi"])
         for name, t in spec["tables"].items()
     }
+    if spec["form"] == "PS-1":
+        main = spec["tables"]["main"]
+        for r, c, left in main["starts"]:  # something else is printed before the cell
+            x, y, w, h = tables["main"][r][c]
+            start = round(left * DPI / spec["dpi"])
+            tables["main"][r][c] = [start, y, x + w - start, h]
+        return {
+            "electronics": _grid(tables["main"], main["labels"]),
+            "electronics-new": _grid(tables["new"]),
+            "vms-systems": _grid(tables["vms"]),
+        } | {name: _field(box, spec["dpi"]) for name, box in spec["fields"].items()}
+    if spec["form"] == "PS-3":
+        names = {
+            "times": "set-sequence-times",
+            "total": "target-total",
+            "discarded": "target-discarded",
+            "retained": "target-retained",
+            "other": "bycatch-landings",
+        }
+        return {
+            region: _grid(tables[name], spec["tables"][name]["labels"])
+            for name, region in names.items()
+        } | {name: _field(box, spec["dpi"]) for name, box in spec["fields"].items()}
     if spec["form"] == "PS-2":
         return {
             "positions": _grid(tables["main"], LOG_COLUMNS),
@@ -191,7 +222,7 @@ def build(path: Path, assets: Path = ASSETS, fonts: Path = FONTS) -> Path:
     payload = json.loads(features.read_text(encoding="utf-8"))
     algorithms = payload.pop("algorithms")
     payload |= {"imageFile": png.name, "imageSha256": digest, "algorithms": algorithms}
-    features.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
+    features.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     return png
 
 

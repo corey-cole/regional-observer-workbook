@@ -1,0 +1,1111 @@
+{
+  "schemaVersion": 2,
+  "revision": "2007",
+  "form": "PS-1",
+  "page": "page1",
+  "title": "General Information",
+  "regions": {
+    "electronics": {
+      "kind": "grid",
+      "rows": 11,
+      "cols": 5,
+      "columnLabels": [
+        "yn",
+        "usage",
+        "make",
+        "model",
+        "comments"
+      ],
+      "grid": [
+        [
+          [
+            404,
+            839,
+            66,
+            35
+          ],
+          [
+            470,
+            839,
+            64,
+            35
+          ],
+          [
+            534,
+            839,
+            184,
+            35
+          ],
+          [
+            718,
+            839,
+            154,
+            35
+          ],
+          [
+            872,
+            839,
+            296,
+            35
+          ]
+        ],
+        [
+          [
+            404,
+            874,
+            66,
+            36
+          ],
+          [
+            470,
+            874,
+            64,
+            36
+          ],
+          [
+            534,
+            874,
+            184,
+            36
+          ],
+          [
+            718,
+            874,
+            154,
+            36
+          ],
+          [
+            872,
+            874,
+            296,
+            36
+          ]
+        ],
+        [
+          [
+            404,
+            910,
+            66,
+            35
+          ],
+          [
+            470,
+            910,
+            64,
+            35
+          ],
+          [
+            534,
+            910,
+            184,
+            35
+          ],
+          [
+            718,
+            910,
+            154,
+            35
+          ],
+          [
+            872,
+            910,
+            296,
+            35
+          ]
+        ],
+        [
+          [
+            404,
+            945,
+            66,
+            35
+          ],
+          [
+            470,
+            945,
+            64,
+            35
+          ],
+          [
+            534,
+            945,
+            184,
+            35
+          ],
+          [
+            718,
+            945,
+            154,
+            35
+          ],
+          [
+            872,
+            945,
+            296,
+            35
+          ]
+        ],
+        [
+          [
+            404,
+            980,
+            66,
+            36
+          ],
+          [
+            470,
+            980,
+            64,
+            36
+          ],
+          [
+            534,
+            980,
+            184,
+            36
+          ],
+          [
+            718,
+            980,
+            154,
+            36
+          ],
+          [
+            872,
+            980,
+            296,
+            36
+          ]
+        ],
+        [
+          [
+            404,
+            1016,
+            66,
+            34
+          ],
+          [
+            470,
+            1016,
+            64,
+            34
+          ],
+          [
+            534,
+            1016,
+            184,
+            34
+          ],
+          [
+            718,
+            1016,
+            154,
+            34
+          ],
+          [
+            970,
+            1016,
+            198,
+            34
+          ]
+        ],
+        [
+          [
+            404,
+            1050,
+            66,
+            35
+          ],
+          [
+            470,
+            1050,
+            64,
+            35
+          ],
+          [
+            534,
+            1050,
+            184,
+            35
+          ],
+          [
+            718,
+            1050,
+            154,
+            35
+          ],
+          [
+            970,
+            1050,
+            198,
+            35
+          ]
+        ],
+        [
+          [
+            404,
+            1085,
+            66,
+            35
+          ],
+          [
+            470,
+            1085,
+            64,
+            35
+          ],
+          [
+            534,
+            1085,
+            184,
+            35
+          ],
+          [
+            718,
+            1085,
+            154,
+            35
+          ],
+          [
+            872,
+            1085,
+            296,
+            35
+          ]
+        ],
+        [
+          [
+            404,
+            1120,
+            66,
+            36
+          ],
+          [
+            470,
+            1120,
+            64,
+            36
+          ],
+          [
+            534,
+            1120,
+            184,
+            36
+          ],
+          [
+            718,
+            1120,
+            154,
+            36
+          ],
+          [
+            872,
+            1120,
+            296,
+            36
+          ]
+        ],
+        [
+          [
+            404,
+            1156,
+            66,
+            34
+          ],
+          [
+            470,
+            1156,
+            64,
+            34
+          ],
+          [
+            534,
+            1156,
+            184,
+            34
+          ],
+          [
+            718,
+            1156,
+            154,
+            34
+          ],
+          [
+            872,
+            1156,
+            296,
+            34
+          ]
+        ],
+        [
+          [
+            404,
+            1190,
+            66,
+            36
+          ],
+          [
+            470,
+            1190,
+            64,
+            36
+          ],
+          [
+            534,
+            1190,
+            184,
+            36
+          ],
+          [
+            718,
+            1190,
+            154,
+            36
+          ],
+          [
+            872,
+            1190,
+            296,
+            36
+          ]
+        ]
+      ]
+    },
+    "electronics-new": {
+      "kind": "grid",
+      "rows": 3,
+      "cols": 1,
+      "grid": [
+        [
+          [
+            144,
+            839,
+            260,
+            35
+          ]
+        ],
+        [
+          [
+            144,
+            874,
+            260,
+            36
+          ]
+        ],
+        [
+          [
+            144,
+            910,
+            260,
+            35
+          ]
+        ]
+      ]
+    },
+    "vms-systems": {
+      "kind": "grid",
+      "rows": 2,
+      "cols": 1,
+      "grid": [
+        [
+          [
+            199,
+            1156,
+            205,
+            34
+          ]
+        ],
+        [
+          [
+            199,
+            1190,
+            205,
+            36
+          ]
+        ]
+      ]
+    },
+    "observer-name": {
+      "kind": "field",
+      "box": [
+        86,
+        171,
+        384,
+        59
+      ]
+    },
+    "trip-id": {
+      "kind": "field",
+      "box": [
+        86,
+        230,
+        384,
+        62
+      ]
+    },
+    "departure-port": {
+      "kind": "field",
+      "box": [
+        470,
+        171,
+        402,
+        59
+      ]
+    },
+    "return-port": {
+      "kind": "field",
+      "box": [
+        470,
+        230,
+        402,
+        62
+      ]
+    },
+    "departure-dd": {
+      "kind": "field",
+      "box": [
+        872,
+        203,
+        66,
+        27
+      ]
+    },
+    "departure-mm": {
+      "kind": "field",
+      "box": [
+        938,
+        203,
+        60,
+        27
+      ]
+    },
+    "departure-yy": {
+      "kind": "field",
+      "box": [
+        998,
+        203,
+        60,
+        27
+      ]
+    },
+    "departure-hh": {
+      "kind": "field",
+      "box": [
+        1061,
+        203,
+        56,
+        27
+      ]
+    },
+    "departure-min": {
+      "kind": "field",
+      "box": [
+        1117,
+        203,
+        51,
+        27
+      ]
+    },
+    "return-dd": {
+      "kind": "field",
+      "box": [
+        872,
+        262,
+        66,
+        30
+      ]
+    },
+    "return-mm": {
+      "kind": "field",
+      "box": [
+        938,
+        262,
+        60,
+        30
+      ]
+    },
+    "return-yy": {
+      "kind": "field",
+      "box": [
+        998,
+        262,
+        60,
+        30
+      ]
+    },
+    "return-hh": {
+      "kind": "field",
+      "box": [
+        1061,
+        262,
+        56,
+        30
+      ]
+    },
+    "return-min": {
+      "kind": "field",
+      "box": [
+        1117,
+        262,
+        51,
+        30
+      ]
+    },
+    "vessel-name": {
+      "kind": "field",
+      "box": [
+        142,
+        320,
+        328,
+        45
+      ]
+    },
+    "vessel-owner": {
+      "kind": "field",
+      "box": [
+        142,
+        365,
+        328,
+        46
+      ]
+    },
+    "registration-number": {
+      "kind": "field",
+      "box": [
+        578,
+        320,
+        295,
+        45
+      ]
+    },
+    "vessel-flag": {
+      "kind": "field",
+      "box": [
+        525,
+        365,
+        102,
+        46
+      ]
+    },
+    "radio-callsign": {
+      "kind": "field",
+      "box": [
+        735,
+        365,
+        138,
+        46
+      ]
+    },
+    "fishing-permits": {
+      "kind": "field",
+      "box": [
+        873,
+        341,
+        295,
+        70
+      ]
+    },
+    "speed-boat-count": {
+      "kind": "field",
+      "box": [
+        139,
+        411,
+        108,
+        52
+      ]
+    },
+    "auxiliary-boat-count": {
+      "kind": "field",
+      "box": [
+        358,
+        411,
+        46,
+        52
+      ]
+    },
+    "tender-boats-yn": {
+      "kind": "field",
+      "box": [
+        536,
+        411,
+        91,
+        52
+      ]
+    },
+    "net-skiff-make": {
+      "kind": "field",
+      "box": [
+        694,
+        426,
+        140,
+        37
+      ]
+    },
+    "net-skiff-power-hp": {
+      "kind": "field",
+      "box": [
+        838,
+        426,
+        108,
+        37
+      ]
+    },
+    "cruising-speed-kts": {
+      "kind": "field",
+      "box": [
+        1032,
+        411,
+        112,
+        52
+      ]
+    },
+    "helicopter-make": {
+      "kind": "field",
+      "box": [
+        232,
+        478,
+        109,
+        40
+      ]
+    },
+    "helicopter-model": {
+      "kind": "field",
+      "box": [
+        341,
+        478,
+        129,
+        40
+      ]
+    },
+    "helicopter-registration": {
+      "kind": "field",
+      "box": [
+        470,
+        478,
+        185,
+        40
+      ]
+    },
+    "helicopter-range": {
+      "kind": "field",
+      "box": [
+        655,
+        478,
+        136,
+        40
+      ]
+    },
+    "helicopter-range-unit": {
+      "kind": "field",
+      "box": [
+        731,
+        478,
+        60,
+        18
+      ]
+    },
+    "helicopter-colour": {
+      "kind": "field",
+      "box": [
+        791,
+        478,
+        125,
+        40
+      ]
+    },
+    "helicopter-vessel-count": {
+      "kind": "field",
+      "box": [
+        1059,
+        463,
+        109,
+        55
+      ]
+    },
+    "power-block-make": {
+      "kind": "field",
+      "box": [
+        142,
+        560,
+        158,
+        33
+      ]
+    },
+    "power-block-model": {
+      "kind": "field",
+      "box": [
+        300,
+        560,
+        170,
+        33
+      ]
+    },
+    "purse-winch-make": {
+      "kind": "field",
+      "box": [
+        525,
+        560,
+        187,
+        33
+      ]
+    },
+    "purse-winch-model": {
+      "kind": "field",
+      "box": [
+        712,
+        560,
+        160,
+        33
+      ]
+    },
+    "brail1-capacity-mt": {
+      "kind": "field",
+      "box": [
+        981,
+        545,
+        162,
+        48
+      ]
+    },
+    "brail2-capacity-mt": {
+      "kind": "field",
+      "box": [
+        981,
+        593,
+        162,
+        53
+      ]
+    },
+    "net-max-depth": {
+      "kind": "field",
+      "box": [
+        142,
+        593,
+        71,
+        53
+      ]
+    },
+    "net-max-depth-unit": {
+      "kind": "field",
+      "box": [
+        213,
+        593,
+        34,
+        53
+      ]
+    },
+    "net-max-length": {
+      "kind": "field",
+      "box": [
+        312,
+        593,
+        86,
+        53
+      ]
+    },
+    "net-max-length-unit": {
+      "kind": "field",
+      "box": [
+        398,
+        593,
+        72,
+        53
+      ]
+    },
+    "net-strip-count": {
+      "kind": "field",
+      "box": [
+        516,
+        593,
+        111,
+        53
+      ]
+    },
+    "mesh-size": {
+      "kind": "field",
+      "box": [
+        712,
+        593,
+        90,
+        53
+      ]
+    },
+    "mesh-size-unit": {
+      "kind": "field",
+      "box": [
+        802,
+        593,
+        70,
+        53
+      ]
+    },
+    "brailing-type": {
+      "kind": "field",
+      "box": [
+        188,
+        646,
+        980,
+        65
+      ]
+    },
+    "gps-yn": {
+      "kind": "field",
+      "box": [
+        404,
+        739,
+        66,
+        35
+      ]
+    },
+    "gps-usage": {
+      "kind": "field",
+      "box": [
+        470,
+        739,
+        64,
+        35
+      ]
+    },
+    "track-plotter-yn": {
+      "kind": "field",
+      "box": [
+        404,
+        774,
+        66,
+        35
+      ]
+    },
+    "track-plotter-usage": {
+      "kind": "field",
+      "box": [
+        470,
+        774,
+        64,
+        35
+      ]
+    },
+    "depth-sounder-yn": {
+      "kind": "field",
+      "box": [
+        872,
+        739,
+        73,
+        35
+      ]
+    },
+    "depth-sounder-usage": {
+      "kind": "field",
+      "box": [
+        945,
+        739,
+        68,
+        35
+      ]
+    },
+    "sst-gauge-yn": {
+      "kind": "field",
+      "box": [
+        872,
+        774,
+        73,
+        35
+      ]
+    },
+    "sst-gauge-usage": {
+      "kind": "field",
+      "box": [
+        945,
+        774,
+        68,
+        35
+      ]
+    },
+    "gps-buoy-count": {
+      "kind": "field",
+      "box": [
+        916,
+        1016,
+        54,
+        34
+      ]
+    },
+    "echo-buoy-count": {
+      "kind": "field",
+      "box": [
+        916,
+        1050,
+        54,
+        35
+      ]
+    },
+    "satellite-phone-yn": {
+      "kind": "field",
+      "box": [
+        470,
+        1226,
+        64,
+        35
+      ]
+    },
+    "satellite-phone-number": {
+      "kind": "field",
+      "box": [
+        579,
+        1226,
+        184,
+        35
+      ]
+    },
+    "mobile-phone-yn": {
+      "kind": "field",
+      "box": [
+        849,
+        1226,
+        67,
+        35
+      ]
+    },
+    "mobile-phone-number": {
+      "kind": "field",
+      "box": [
+        964,
+        1226,
+        204,
+        35
+      ]
+    },
+    "fax-yn": {
+      "kind": "field",
+      "box": [
+        470,
+        1261,
+        64,
+        35
+      ]
+    },
+    "fax-number": {
+      "kind": "field",
+      "box": [
+        579,
+        1261,
+        184,
+        35
+      ]
+    },
+    "email-yn": {
+      "kind": "field",
+      "box": [
+        849,
+        1261,
+        67,
+        35
+      ]
+    },
+    "email-address": {
+      "kind": "field",
+      "box": [
+        964,
+        1261,
+        204,
+        35
+      ]
+    },
+    "weather-fax-yn": {
+      "kind": "field",
+      "box": [
+        470,
+        1296,
+        64,
+        35
+      ]
+    },
+    "satellite-monitor-yn": {
+      "kind": "field",
+      "box": [
+        700,
+        1296,
+        63,
+        35
+      ]
+    },
+    "other-information-yn": {
+      "kind": "field",
+      "box": [
+        350,
+        1331,
+        77,
+        52
+      ]
+    },
+    "phytoplankton-yn": {
+      "kind": "field",
+      "box": [
+        650,
+        1331,
+        50,
+        22
+      ]
+    },
+    "phytoplankton-url": {
+      "kind": "field",
+      "box": [
+        470,
+        1353,
+        230,
+        30
+      ]
+    },
+    "sst-information-yn": {
+      "kind": "field",
+      "box": [
+        862,
+        1331,
+        54,
+        22
+      ]
+    },
+    "sst-information-url": {
+      "kind": "field",
+      "box": [
+        700,
+        1353,
+        216,
+        30
+      ]
+    },
+    "sea-height-yn": {
+      "kind": "field",
+      "box": [
+        1118,
+        1331,
+        50,
+        22
+      ]
+    },
+    "sea-height-url": {
+      "kind": "field",
+      "box": [
+        916,
+        1353,
+        252,
+        30
+      ]
+    },
+    "comments": {
+      "kind": "field",
+      "box": [
+        86,
+        1430,
+        788,
+        174
+      ]
+    }
+  },
+  "image": {
+    "file": "page1.png",
+    "width": 1240,
+    "height": 1754,
+    "dpi": 150,
+    "sha256": "8fbccff3a4637e865b3ae39e2076c26320cd97f277b7680df85fc016630d3d4b"
+  }
+}

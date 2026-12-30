@@ -1,0 +1,3399 @@
+{
+  "note": "Positions are pixels at 200 dpi. Lines are [x0, y0, x1, y1, grey]. Holds printed lines and words only.",
+  "revision": "2007",
+  "form": "PS-1",
+  "page": "page1",
+  "dpi": 200,
+  "width": 1653,
+  "height": 2330,
+  "tables": {
+    "main": {
+      "rows": [
+        1119,
+        1166,
+        1213,
+        1260,
+        1307,
+        1354,
+        1400,
+        1447,
+        1493,
+        1541,
+        1587,
+        1634
+      ],
+      "cols": [
+        538,
+        627,
+        712,
+        958,
+        1163,
+        1558
+      ],
+      "labels": [
+        "yn",
+        "usage",
+        "make",
+        "model",
+        "comments"
+      ],
+      "starts": [
+        [
+          5,
+          4,
+          1293
+        ],
+        [
+          6,
+          4,
+          1293
+        ]
+      ]
+    },
+    "new": {
+      "rows": [
+        1119,
+        1166,
+        1213,
+        1260
+      ],
+      "cols": [
+        192,
+        538
+      ]
+    },
+    "vms": {
+      "rows": [
+        1541,
+        1587,
+        1634
+      ],
+      "cols": [
+        265,
+        538
+      ]
+    }
+  },
+  "fields": {
+    "observer-name": [
+      114,
+      228,
+      627,
+      307
+    ],
+    "trip-id": [
+      114,
+      307,
+      627,
+      389
+    ],
+    "departure-port": [
+      627,
+      228,
+      1163,
+      307
+    ],
+    "return-port": [
+      627,
+      307,
+      1163,
+      389
+    ],
+    "departure-dd": [
+      1163,
+      271,
+      1250,
+      307
+    ],
+    "departure-mm": [
+      1250,
+      271,
+      1331,
+      307
+    ],
+    "departure-yy": [
+      1331,
+      271,
+      1411,
+      307
+    ],
+    "departure-hh": [
+      1415,
+      271,
+      1489,
+      307
+    ],
+    "departure-min": [
+      1489,
+      271,
+      1558,
+      307
+    ],
+    "return-dd": [
+      1163,
+      350,
+      1250,
+      389
+    ],
+    "return-mm": [
+      1250,
+      350,
+      1331,
+      389
+    ],
+    "return-yy": [
+      1331,
+      350,
+      1411,
+      389
+    ],
+    "return-hh": [
+      1415,
+      350,
+      1489,
+      389
+    ],
+    "return-min": [
+      1489,
+      350,
+      1558,
+      389
+    ],
+    "vessel-name": [
+      190,
+      426,
+      627,
+      487
+    ],
+    "vessel-owner": [
+      190,
+      487,
+      627,
+      548
+    ],
+    "registration-number": [
+      770,
+      426,
+      1164,
+      487
+    ],
+    "vessel-flag": [
+      700,
+      487,
+      836,
+      548
+    ],
+    "radio-callsign": [
+      980,
+      487,
+      1164,
+      548
+    ],
+    "fishing-permits": [
+      1164,
+      455,
+      1558,
+      548
+    ],
+    "speed-boat-count": [
+      185,
+      548,
+      329,
+      617
+    ],
+    "auxiliary-boat-count": [
+      478,
+      548,
+      538,
+      617
+    ],
+    "tender-boats-yn": [
+      715,
+      548,
+      836,
+      617
+    ],
+    "net-skiff-make": [
+      925,
+      568,
+      1112,
+      617
+    ],
+    "net-skiff-power-hp": [
+      1118,
+      568,
+      1262,
+      617
+    ],
+    "cruising-speed-kts": [
+      1376,
+      548,
+      1526,
+      617
+    ],
+    "helicopter-make": [
+      310,
+      638,
+      455,
+      690
+    ],
+    "helicopter-model": [
+      455,
+      638,
+      627,
+      690
+    ],
+    "helicopter-registration": [
+      627,
+      638,
+      873,
+      690
+    ],
+    "helicopter-range": [
+      873,
+      638,
+      1055,
+      690
+    ],
+    "helicopter-range-unit": [
+      975,
+      638,
+      1055,
+      662
+    ],
+    "helicopter-colour": [
+      1055,
+      638,
+      1222,
+      690
+    ],
+    "helicopter-vessel-count": [
+      1412,
+      617,
+      1558,
+      690
+    ],
+    "power-block-make": [
+      190,
+      746,
+      400,
+      791
+    ],
+    "power-block-model": [
+      400,
+      746,
+      627,
+      791
+    ],
+    "purse-winch-make": [
+      700,
+      746,
+      950,
+      791
+    ],
+    "purse-winch-model": [
+      950,
+      746,
+      1163,
+      791
+    ],
+    "brail1-capacity-mt": [
+      1308,
+      727,
+      1524,
+      791
+    ],
+    "brail2-capacity-mt": [
+      1308,
+      791,
+      1524,
+      861
+    ],
+    "net-max-depth": [
+      190,
+      791,
+      284,
+      861
+    ],
+    "net-max-depth-unit": [
+      284,
+      791,
+      329,
+      861
+    ],
+    "net-max-length": [
+      416,
+      791,
+      530,
+      861
+    ],
+    "net-max-length-unit": [
+      530,
+      791,
+      627,
+      861
+    ],
+    "net-strip-count": [
+      688,
+      791,
+      836,
+      861
+    ],
+    "mesh-size": [
+      950,
+      791,
+      1070,
+      861
+    ],
+    "mesh-size-unit": [
+      1070,
+      791,
+      1163,
+      861
+    ],
+    "brailing-type": [
+      250,
+      861,
+      1558,
+      948
+    ],
+    "gps-yn": [
+      538,
+      985,
+      627,
+      1032
+    ],
+    "gps-usage": [
+      627,
+      985,
+      712,
+      1032
+    ],
+    "track-plotter-yn": [
+      538,
+      1032,
+      627,
+      1079
+    ],
+    "track-plotter-usage": [
+      627,
+      1032,
+      712,
+      1079
+    ],
+    "depth-sounder-yn": [
+      1163,
+      985,
+      1260,
+      1032
+    ],
+    "depth-sounder-usage": [
+      1260,
+      985,
+      1351,
+      1032
+    ],
+    "sst-gauge-yn": [
+      1163,
+      1032,
+      1260,
+      1079
+    ],
+    "sst-gauge-usage": [
+      1260,
+      1032,
+      1351,
+      1079
+    ],
+    "gps-buoy-count": [
+      1222,
+      1354,
+      1293,
+      1400
+    ],
+    "echo-buoy-count": [
+      1222,
+      1400,
+      1293,
+      1447
+    ],
+    "satellite-phone-yn": [
+      627,
+      1634,
+      712,
+      1681
+    ],
+    "satellite-phone-number": [
+      772,
+      1634,
+      1017,
+      1681
+    ],
+    "mobile-phone-yn": [
+      1132,
+      1634,
+      1221,
+      1681
+    ],
+    "mobile-phone-number": [
+      1286,
+      1634,
+      1558,
+      1681
+    ],
+    "fax-yn": [
+      627,
+      1681,
+      712,
+      1728
+    ],
+    "fax-number": [
+      772,
+      1681,
+      1017,
+      1728
+    ],
+    "email-yn": [
+      1132,
+      1681,
+      1221,
+      1728
+    ],
+    "email-address": [
+      1286,
+      1681,
+      1558,
+      1728
+    ],
+    "weather-fax-yn": [
+      627,
+      1728,
+      712,
+      1775
+    ],
+    "satellite-monitor-yn": [
+      934,
+      1728,
+      1017,
+      1775
+    ],
+    "other-information-yn": [
+      466,
+      1775,
+      569,
+      1844
+    ],
+    "phytoplankton-yn": [
+      866,
+      1775,
+      934,
+      1804
+    ],
+    "phytoplankton-url": [
+      627,
+      1804,
+      934,
+      1844
+    ],
+    "sst-information-yn": [
+      1150,
+      1775,
+      1221,
+      1804
+    ],
+    "sst-information-url": [
+      934,
+      1804,
+      1221,
+      1844
+    ],
+    "sea-height-yn": [
+      1490,
+      1775,
+      1558,
+      1804
+    ],
+    "sea-height-url": [
+      1221,
+      1804,
+      1558,
+      1844
+    ],
+    "comments": [
+      114,
+      1906,
+      1166,
+      2138
+    ]
+  },
+  "lines": [
+    [
+      114,
+      96,
+      1558,
+      98,
+      102
+    ],
+    [
+      114,
+      173,
+      1558,
+      193,
+      0
+    ],
+    [
+      114,
+      227,
+      1558,
+      228,
+      110
+    ],
+    [
+      1163,
+      270,
+      1558,
+      272,
+      110
+    ],
+    [
+      114,
+      306,
+      1558,
+      307,
+      110
+    ],
+    [
+      1163,
+      348,
+      1558,
+      351,
+      110
+    ],
+    [
+      114,
+      386,
+      1558,
+      392,
+      0
+    ],
+    [
+      114,
+      425,
+      1558,
+      427,
+      110
+    ],
+    [
+      114,
+      486,
+      1164,
+      488,
+      110
+    ],
+    [
+      114,
+      547,
+      1558,
+      549,
+      110
+    ],
+    [
+      114,
+      618,
+      1558,
+      620,
+      110
+    ],
+    [
+      114,
+      686,
+      1558,
+      693,
+      0
+    ],
+    [
+      114,
+      725,
+      1558,
+      727,
+      110
+    ],
+    [
+      114,
+      789,
+      1558,
+      791,
+      110
+    ],
+    [
+      114,
+      860,
+      1558,
+      862,
+      110
+    ],
+    [
+      114,
+      944,
+      1558,
+      950,
+      0
+    ],
+    [
+      114,
+      983,
+      1351,
+      985,
+      110
+    ],
+    [
+      538,
+      1031,
+      712,
+      1033,
+      110
+    ],
+    [
+      1163,
+      1030,
+      1351,
+      1032,
+      110
+    ],
+    [
+      538,
+      1078,
+      712,
+      1080,
+      110
+    ],
+    [
+      1163,
+      1077,
+      1351,
+      1079,
+      110
+    ],
+    [
+      192,
+      1118,
+      1558,
+      1119,
+      110
+    ],
+    [
+      192,
+      1165,
+      1558,
+      1166,
+      110
+    ],
+    [
+      192,
+      1211,
+      1558,
+      1213,
+      110
+    ],
+    [
+      192,
+      1258,
+      1558,
+      1260,
+      110
+    ],
+    [
+      538,
+      1305,
+      1558,
+      1307,
+      110
+    ],
+    [
+      538,
+      1352,
+      1558,
+      1354,
+      110
+    ],
+    [
+      538,
+      1398,
+      1558,
+      1400,
+      110
+    ],
+    [
+      538,
+      1445,
+      1558,
+      1447,
+      110
+    ],
+    [
+      538,
+      1492,
+      1558,
+      1494,
+      110
+    ],
+    [
+      192,
+      1539,
+      1558,
+      1541,
+      33
+    ],
+    [
+      265,
+      1586,
+      1558,
+      1588,
+      110
+    ],
+    [
+      192,
+      1632,
+      1558,
+      1635,
+      26
+    ],
+    [
+      466,
+      1680,
+      1558,
+      1681,
+      110
+    ],
+    [
+      192,
+      1726,
+      1558,
+      1729,
+      34
+    ],
+    [
+      466,
+      1774,
+      1558,
+      1776,
+      110
+    ],
+    [
+      114,
+      1841,
+      1558,
+      1847,
+      0
+    ],
+    [
+      114,
+      2137,
+      1558,
+      2139,
+      110
+    ],
+    [
+      114,
+      97,
+      115,
+      2138,
+      110
+    ],
+    [
+      1558,
+      97,
+      1559,
+      2138,
+      110
+    ],
+    [
+      626,
+      228,
+      627,
+      389,
+      110
+    ],
+    [
+      1163,
+      228,
+      1165,
+      389,
+      110
+    ],
+    [
+      1248,
+      271,
+      1250,
+      307,
+      110
+    ],
+    [
+      1330,
+      271,
+      1331,
+      307,
+      110
+    ],
+    [
+      1410,
+      271,
+      1415,
+      307,
+      110
+    ],
+    [
+      1410,
+      271,
+      1416,
+      307,
+      110
+    ],
+    [
+      1488,
+      271,
+      1489,
+      307,
+      110
+    ],
+    [
+      1248,
+      350,
+      1250,
+      389,
+      110
+    ],
+    [
+      1329,
+      350,
+      1331,
+      389,
+      110
+    ],
+    [
+      1410,
+      350,
+      1412,
+      389,
+      110
+    ],
+    [
+      1410,
+      350,
+      1415,
+      389,
+      110
+    ],
+    [
+      1488,
+      350,
+      1489,
+      389,
+      110
+    ],
+    [
+      626,
+      426,
+      627,
+      548,
+      110
+    ],
+    [
+      1163,
+      426,
+      1164,
+      548,
+      110
+    ],
+    [
+      835,
+      487,
+      836,
+      617,
+      110
+    ],
+    [
+      328,
+      548,
+      329,
+      617,
+      110
+    ],
+    [
+      537,
+      548,
+      538,
+      617,
+      110
+    ],
+    [
+      1292,
+      548,
+      1294,
+      617,
+      110
+    ],
+    [
+      625,
+      617,
+      627,
+      690,
+      110
+    ],
+    [
+      872,
+      617,
+      873,
+      690,
+      110
+    ],
+    [
+      1053,
+      617,
+      1055,
+      690,
+      110
+    ],
+    [
+      1220,
+      617,
+      1222,
+      690,
+      110
+    ],
+    [
+      625,
+      727,
+      627,
+      861,
+      110
+    ],
+    [
+      1162,
+      727,
+      1164,
+      861,
+      110
+    ],
+    [
+      328,
+      791,
+      329,
+      861,
+      110
+    ],
+    [
+      835,
+      791,
+      836,
+      861,
+      110
+    ],
+    [
+      537,
+      985,
+      539,
+      1079,
+      110
+    ],
+    [
+      626,
+      985,
+      627,
+      1079,
+      110
+    ],
+    [
+      711,
+      985,
+      712,
+      1079,
+      110
+    ],
+    [
+      1162,
+      985,
+      1164,
+      1079,
+      110
+    ],
+    [
+      1259,
+      985,
+      1260,
+      1079,
+      110
+    ],
+    [
+      1350,
+      985,
+      1351,
+      1079,
+      110
+    ],
+    [
+      191,
+      1119,
+      192,
+      1260,
+      110
+    ],
+    [
+      538,
+      1119,
+      539,
+      1634,
+      110
+    ],
+    [
+      626,
+      1119,
+      628,
+      1844,
+      110
+    ],
+    [
+      712,
+      1119,
+      713,
+      1728,
+      110
+    ],
+    [
+      957,
+      1119,
+      958,
+      1634,
+      110
+    ],
+    [
+      1162,
+      1119,
+      1164,
+      1634,
+      110
+    ],
+    [
+      1221,
+      1354,
+      1222,
+      1447,
+      110
+    ],
+    [
+      1292,
+      1354,
+      1293,
+      1447,
+      110
+    ],
+    [
+      265,
+      1541,
+      266,
+      1634,
+      110
+    ],
+    [
+      466,
+      1634,
+      467,
+      1844,
+      110
+    ],
+    [
+      711,
+      1728,
+      713,
+      1775,
+      110
+    ],
+    [
+      1016,
+      1634,
+      1018,
+      1775,
+      31
+    ],
+    [
+      1131,
+      1634,
+      1132,
+      1728,
+      110
+    ],
+    [
+      1220,
+      1634,
+      1221,
+      1728,
+      110
+    ],
+    [
+      933,
+      1728,
+      934,
+      1844,
+      110
+    ],
+    [
+      1219,
+      1775,
+      1221,
+      1844,
+      110
+    ],
+    [
+      568,
+      1775,
+      569,
+      1844,
+      110
+    ],
+    [
+      1163,
+      1844,
+      1168,
+      2138,
+      0
+    ]
+  ],
+  "bars": [],
+  "arrows": [],
+  "ellipses": [],
+  "labels": [
+    {
+      "text": "Y",
+      "x": 550,
+      "y": 1133,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 577,
+      "y": 1133,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 595,
+      "y": 1133,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 550,
+      "y": 1180,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 577,
+      "y": 1180,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1180,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 551,
+      "y": 1227,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 577,
+      "y": 1227,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1227,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 551,
+      "y": 1274,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 578,
+      "y": 1273,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1274,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 551,
+      "y": 1321,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 578,
+      "y": 1320,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1321,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 551,
+      "y": 1367,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 578,
+      "y": 1367,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1367,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 551,
+      "y": 1413,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 577,
+      "y": 1414,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1414,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 551,
+      "y": 1460,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 577,
+      "y": 1461,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1461,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 551,
+      "y": 1507,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 577,
+      "y": 1508,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1508,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 550,
+      "y": 1554,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 577,
+      "y": 1554,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1554,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 550,
+      "y": 1601,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 577,
+      "y": 1601,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 596,
+      "y": 1601,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 638,
+      "y": 1647,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 664,
+      "y": 1648,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 683,
+      "y": 1647,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 638,
+      "y": 1694,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 664,
+      "y": 1694,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 683,
+      "y": 1694,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 637,
+      "y": 1741,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 664,
+      "y": 1742,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 683,
+      "y": 1742,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 1144,
+      "y": 1647,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 1171,
+      "y": 1647,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 1190,
+      "y": 1647,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 1144,
+      "y": 1694,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 1171,
+      "y": 1694,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 1190,
+      "y": 1695,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 944,
+      "y": 1741,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 970,
+      "y": 1742,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 989,
+      "y": 1742,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 486,
+      "y": 1798,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 513,
+      "y": 1797,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 531,
+      "y": 1798,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 867,
+      "y": 1779,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 892,
+      "y": 1778,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 908,
+      "y": 1779,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 1153,
+      "y": 1780,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 1178,
+      "y": 1780,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 1195,
+      "y": 1781,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 1491,
+      "y": 1780,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 1516,
+      "y": 1780,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "N",
+      "x": 1533,
+      "y": 1781,
+      "font": "LiberationSans-Regular",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "ALL",
+      "x": 1189,
+      "y": 1907,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "-",
+      "x": 1235,
+      "y": 1914,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "used all the time in fishing",
+      "x": 1253,
+      "y": 1906,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "TRA",
+      "x": 1190,
+      "y": 1928,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "-",
+      "x": 1235,
+      "y": 1936,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "used only in transit",
+      "x": 1253,
+      "y": 1928,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "OIF",
+      "x": 1189,
+      "y": 1950,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "-",
+      "x": 1235,
+      "y": 1959,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "used often in fishing",
+      "x": 1253,
+      "y": 1951,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "SIF",
+      "x": 1189,
+      "y": 1973,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "-",
+      "x": 1235,
+      "y": 1981,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "used sometimes in fishing",
+      "x": 1253,
+      "y": 1973,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "RAR",
+      "x": 1190,
+      "y": 1996,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "-",
+      "x": 1236,
+      "y": 2003,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "rarely used",
+      "x": 1253,
+      "y": 1996,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "BRO",
+      "x": 1190,
+      "y": 2018,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "-",
+      "x": 1236,
+      "y": 2026,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "broken now but used normally",
+      "x": 1253,
+      "y": 2018,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "NOL",
+      "x": 1190,
+      "y": 2041,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "-",
+      "x": 1236,
+      "y": 2048,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "no longer ever used",
+      "x": 1254,
+      "y": 2041,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "NET -",
+      "x": 120,
+      "y": 799,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MAX.",
+      "x": 128,
+      "y": 819,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "DEPTH:",
+      "x": 129,
+      "y": 839,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "NET -",
+      "x": 334,
+      "y": 799,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MAX.",
+      "x": 346,
+      "y": 819,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "LENGTH:",
+      "x": 347,
+      "y": 839,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "NET -",
+      "x": 628,
+      "y": 799,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "No. of",
+      "x": 628,
+      "y": 819,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "STRIPS",
+      "x": 628,
+      "y": 838,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "NET -",
+      "x": 841,
+      "y": 798,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MESH SIZE",
+      "x": 854,
+      "y": 818,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "(of main body)",
+      "x": 854,
+      "y": 838,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "CM",
+      "x": 1080,
+      "y": 834,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "IN",
+      "x": 1119,
+      "y": 834,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "COMMUNICATION",
+      "x": 203,
+      "y": 1662,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "SERVICES",
+      "x": 234,
+      "y": 1684,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "PHONES",
+      "x": 384,
+      "y": 1650,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "OTHER",
+      "x": 396,
+      "y": 1697,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "INFORMATION",
+      "x": 217,
+      "y": 1746,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "SERVICES",
+      "x": 234,
+      "y": 1768,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "WEATHER",
+      "x": 371,
+      "y": 1745,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "OTHER",
+      "x": 396,
+      "y": 1799,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "SATELLITE:",
+      "x": 498,
+      "y": 1649,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "FACSIMILE:",
+      "x": 498,
+      "y": 1696,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "WEATHER FAX:",
+      "x": 482,
+      "y": 1743,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "MOBILE:",
+      "x": 1038,
+      "y": 1649,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "EMAIL:",
+      "x": 1045,
+      "y": 1696,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "SATELLITE MONITOR",
+      "x": 749,
+      "y": 1744,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "USAGE",
+      "x": 636,
+      "y": 963,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "USAGE",
+      "x": 1271,
+      "y": 962,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "GPS",
+      "x": 491,
+      "y": 1001,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "TRACK PLOTTER",
+      "x": 385,
+      "y": 1048,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "DEPTH SOUNDER",
+      "x": 999,
+      "y": 1000,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "SST GAUGE",
+      "x": 1052,
+      "y": 1047,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "USAGE",
+      "x": 638,
+      "y": 1097,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "BIRD RADAR",
+      "x": 422,
+      "y": 1277,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "SONAR",
+      "x": 467,
+      "y": 1323,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "GPS BUOYS",
+      "x": 427,
+      "y": 1369,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "ECHO SOUNDING BUOY",
+      "x": 328,
+      "y": 1415,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "NET DEPTH INSTRUMENTATION",
+      "x": 262,
+      "y": 1462,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "DOPPLER CURRENT METER",
+      "x": 292,
+      "y": 1510,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "VESSEL",
+      "x": 122,
+      "y": 439,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "NAME",
+      "x": 130,
+      "y": 459,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "VESSEL",
+      "x": 122,
+      "y": 500,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "OWNER",
+      "x": 123,
+      "y": 520,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "COUNTRY",
+      "x": 633,
+      "y": 429,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "REGISTRATION",
+      "x": 650,
+      "y": 449,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "NUMBER",
+      "x": 682,
+      "y": 469,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "VESSEL",
+      "x": 632,
+      "y": 500,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "FLAG",
+      "x": 645,
+      "y": 520,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "INTERNATIONAL",
+      "x": 849,
+      "y": 500,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "RADIO CALLSIGN",
+      "x": 846,
+      "y": 520,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "FISHING PERMIT(S) OR LICENCE NUMBER(S)",
+      "x": 1205,
+      "y": 434,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 560,
+      "y": 999,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 578,
+      "y": 999,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 590,
+      "y": 1000,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 560,
+      "y": 1046,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 578,
+      "y": 1046,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 590,
+      "y": 1047,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 1188,
+      "y": 998,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 1206,
+      "y": 999,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 1218,
+      "y": 998,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "Y",
+      "x": 1188,
+      "y": 1045,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 1206,
+      "y": 1046,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 1218,
+      "y": 1045,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.08
+    },
+    {
+      "text": "MAKE",
+      "x": 986,
+      "y": 551,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 1109,
+      "y": 552,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "POWER",
+      "x": 1152,
+      "y": 551,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "NET SKIFF",
+      "x": 838,
+      "y": 576,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "ENGINE :",
+      "x": 846,
+      "y": 595,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "/",
+      "x": 1111,
+      "y": 591,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "hp",
+      "x": 1268,
+      "y": 592,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "VESSEL",
+      "x": 1295,
+      "y": 554,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "CRUISING",
+      "x": 1295,
+      "y": 574,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "SPEED:",
+      "x": 1311,
+      "y": 593,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "kts",
+      "x": 1531,
+      "y": 596,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "D D",
+      "x": 1191,
+      "y": 251,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "M M",
+      "x": 1272,
+      "y": 251,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y Y",
+      "x": 1338,
+      "y": 251,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "h h",
+      "x": 1438,
+      "y": 251,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "m m",
+      "x": 1507,
+      "y": 254,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "D D",
+      "x": 1191,
+      "y": 330,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "M M",
+      "x": 1272,
+      "y": 330,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y Y",
+      "x": 1337,
+      "y": 329,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "h h",
+      "x": 1438,
+      "y": 330,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "m m",
+      "x": 1506,
+      "y": 333,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "MAKE",
+      "x": 355,
+      "y": 623,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MODEL",
+      "x": 499,
+      "y": 623,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "REGISTRATION NUMBER",
+      "x": 630,
+      "y": 622,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "EFFECTIVE RANGE",
+      "x": 875,
+      "y": 622,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "KMS",
+      "x": 985,
+      "y": 642,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "NM",
+      "x": 1025,
+      "y": 642,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "COLOUR",
+      "x": 1056,
+      "y": 622,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "No. of VESSELS that the",
+      "x": 1236,
+      "y": 625,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "HELICOPTER SERVICES:",
+      "x": 1229,
+      "y": 645,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "(including this vessel)",
+      "x": 1247,
+      "y": 665,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Y",
+      "x": 1223,
+      "y": 1553,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "/",
+      "x": 1250,
+      "y": 1553,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "N",
+      "x": 1268,
+      "y": 1553,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "/",
+      "x": 1297,
+      "y": 1552,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "N/A",
+      "x": 1315,
+      "y": 1552,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "Y",
+      "x": 1223,
+      "y": 1600,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "/",
+      "x": 1250,
+      "y": 1599,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "N",
+      "x": 1268,
+      "y": 1600,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "/",
+      "x": 1296,
+      "y": 1600,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "N/A",
+      "x": 1315,
+      "y": 1599,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "No. of",
+      "x": 132,
+      "y": 554,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "SPEED",
+      "x": 126,
+      "y": 574,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "BOATS",
+      "x": 126,
+      "y": 594,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "No. of",
+      "x": 339,
+      "y": 554,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "OTHER ONBOARD",
+      "x": 343,
+      "y": 574,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "AUXILARY BOATS",
+      "x": 339,
+      "y": 594,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Do OTHER",
+      "x": 544,
+      "y": 554,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "TENDER BOATS",
+      "x": 552,
+      "y": 574,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "WORK with CATCHER ?",
+      "x": 541,
+      "y": 593,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Phone",
+      "x": 719,
+      "y": 1641,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "No.",
+      "x": 729,
+      "y": 1661,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Fax No.",
+      "x": 715,
+      "y": 1698,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Phone",
+      "x": 1234,
+      "y": 1640,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "No.",
+      "x": 1243,
+      "y": 1660,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Email:",
+      "x": 1234,
+      "y": 1696,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Phytoplankton",
+      "x": 629,
+      "y": 1782,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "SST",
+      "x": 936,
+      "y": 1783,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Sea Height",
+      "x": 1222,
+      "y": 1782,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MAKE",
+      "x": 256,
+      "y": 731,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MODEL",
+      "x": 468,
+      "y": 730,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MAKE",
+      "x": 800,
+      "y": 730,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MODEL",
+      "x": 1021,
+      "y": 730,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "POWER",
+      "x": 120,
+      "y": 752,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "BLOCK:",
+      "x": 124,
+      "y": 772,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "PURSE",
+      "x": 632,
+      "y": 751,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "WINCH:",
+      "x": 637,
+      "y": 771,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "OBSERVER NAME",
+      "x": 115,
+      "y": 230,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 0.92
+    },
+    {
+      "text": "OBSERVER TRIP ID NUMBER",
+      "x": 116,
+      "y": 309,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 0.92
+    },
+    {
+      "text": "DEPARTURE PORT",
+      "x": 629,
+      "y": 230,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 0.92
+    },
+    {
+      "text": "RETURN PORT",
+      "x": 628,
+      "y": 309,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 0.92
+    },
+    {
+      "text": "DEPARTURE (SHIP'S DATE AND TIME)",
+      "x": 1232,
+      "y": 229,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 0.92
+    },
+    {
+      "text": "RETURN (SHIP'S DATE AND TIME)",
+      "x": 1255,
+      "y": 309,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 0.92
+    },
+    {
+      "text": "System:",
+      "x": 267,
+      "y": 1545,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "System:",
+      "x": 267,
+      "y": 1591,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Seals",
+      "x": 1164,
+      "y": 1546,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "intact",
+      "x": 1165,
+      "y": 1566,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Seals",
+      "x": 1164,
+      "y": 1593,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "intact",
+      "x": 1165,
+      "y": 1613,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "How",
+      "x": 1165,
+      "y": 1359,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "many ?",
+      "x": 1165,
+      "y": 1378,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "How",
+      "x": 1165,
+      "y": 1405,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "many ?",
+      "x": 1165,
+      "y": 1425,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "VMS - 1",
+      "x": 195,
+      "y": 1557,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.04
+    },
+    {
+      "text": "VMS - 2",
+      "x": 195,
+      "y": 1604,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.04
+    },
+    {
+      "text": "ALC",
+      "x": 652,
+      "y": 1555,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.04
+    },
+    {
+      "text": "ALC",
+      "x": 652,
+      "y": 1602,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.04
+    },
+    {
+      "text": "TRIP DETAILS",
+      "x": 139,
+      "y": 199,
+      "font": "LiberationSans-Bold",
+      "size": 25,
+      "stretch": 0.96
+    },
+    {
+      "text": "VESSEL CHARACTERISTICS",
+      "x": 140,
+      "y": 398,
+      "font": "LiberationSans-Bold",
+      "size": 25,
+      "stretch": 0.96
+    },
+    {
+      "text": "FISHING GEAR",
+      "x": 139,
+      "y": 699,
+      "font": "LiberationSans-Bold",
+      "size": 25,
+      "stretch": 0.96
+    },
+    {
+      "text": "Y",
+      "x": 738,
+      "y": 570,
+      "font": "LiberationSans-Regular",
+      "size": 23,
+      "stretch": 1.08
+    },
+    {
+      "text": "/",
+      "x": 768,
+      "y": 570,
+      "font": "LiberationSans-Regular",
+      "size": 23,
+      "stretch": 1.08
+    },
+    {
+      "text": "N",
+      "x": 788,
+      "y": 570,
+      "font": "LiberationSans-Regular",
+      "size": 23,
+      "stretch": 1.08
+    },
+    {
+      "text": "BRAIL CAPACITY",
+      "x": 1184,
+      "y": 730,
+      "font": "LiberationSans-Regular",
+      "size": 15,
+      "stretch": 1.0
+    },
+    {
+      "text": "(of first brail)",
+      "x": 1206,
+      "y": 750,
+      "font": "LiberationSans-Regular",
+      "size": 15,
+      "stretch": 1.0
+    },
+    {
+      "text": "mT",
+      "x": 1528,
+      "y": 771,
+      "font": "LiberationSans-Regular",
+      "size": 15,
+      "stretch": 1.0
+    },
+    {
+      "text": "BRAIL CAPACITY",
+      "x": 1184,
+      "y": 797,
+      "font": "LiberationSans-Regular",
+      "size": 15,
+      "stretch": 1.0
+    },
+    {
+      "text": "(of second brail)",
+      "x": 1193,
+      "y": 817,
+      "font": "LiberationSans-Regular",
+      "size": 15,
+      "stretch": 1.0
+    },
+    {
+      "text": "mT",
+      "x": 1528,
+      "y": 841,
+      "font": "LiberationSans-Regular",
+      "size": 15,
+      "stretch": 1.0
+    },
+    {
+      "text": "M",
+      "x": 292,
+      "y": 799,
+      "font": "LiberationSans-Bold",
+      "size": 13,
+      "stretch": 1.0
+    },
+    {
+      "text": "Y",
+      "x": 293,
+      "y": 819,
+      "font": "LiberationSans-Bold",
+      "size": 13,
+      "stretch": 1.0
+    },
+    {
+      "text": "F",
+      "x": 293,
+      "y": 839,
+      "font": "LiberationSans-Bold",
+      "size": 13,
+      "stretch": 1.0
+    },
+    {
+      "text": "Metres",
+      "x": 539,
+      "y": 799,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Yards",
+      "x": 540,
+      "y": 819,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "Fathoms",
+      "x": 539,
+      "y": 838,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "MAKE",
+      "x": 802,
+      "y": 1095,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "MODEL",
+      "x": 1020,
+      "y": 1094,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "COMMENTS",
+      "x": 1300,
+      "y": 1094,
+      "font": "LiberationSans-Regular",
+      "size": 22,
+      "stretch": 1.0
+    },
+    {
+      "text": "NEW -",
+      "x": 126,
+      "y": 1137,
+      "font": "LiberationSans-Italic",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "NEW -",
+      "x": 126,
+      "y": 1184,
+      "font": "LiberationSans-Italic",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "NEW -",
+      "x": 126,
+      "y": 1231,
+      "font": "LiberationSans-Italic",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "SPC/FFA REGIONAL PURSE SEINE",
+      "x": 581,
+      "y": 102,
+      "font": "LiberationSans-Bold",
+      "size": 31,
+      "stretch": 0.96
+    },
+    {
+      "text": "GENERAL INFORMATION",
+      "x": 648,
+      "y": 140,
+      "font": "LiberationSans-Bold",
+      "size": 31,
+      "stretch": 0.96
+    },
+    {
+      "text": "FORM",
+      "x": 1304,
+      "y": 121,
+      "font": "LiberationSans-Bold",
+      "size": 32,
+      "stretch": 0.92
+    },
+    {
+      "text": "PS-1",
+      "x": 1407,
+      "y": 121,
+      "font": "LiberationSans-Bold",
+      "size": 32,
+      "stretch": 0.92
+    },
+    {
+      "text": "HELICOPTER",
+      "x": 136,
+      "y": 633,
+      "font": "LiberationSans-Bold",
+      "size": 17,
+      "stretch": 1.0
+    },
+    {
+      "text": "CHARACTERISTICS",
+      "x": 136,
+      "y": 656,
+      "font": "LiberationSans-Bold",
+      "size": 17,
+      "stretch": 1.0
+    },
+    {
+      "text": "BRAILING TYPE",
+      "x": 133,
+      "y": 886,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "DESCRIPTION:",
+      "x": 136,
+      "y": 906,
+      "font": "LiberationSans-Regular",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "N.B. - fishing can be searching, setting,",
+      "x": 1215,
+      "y": 2092,
+      "font": "LiberationSans-Bold",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "retrieving, deploying, investigating, etc.",
+      "x": 1215,
+      "y": 2109,
+      "font": "LiberationSans-Bold",
+      "size": 14,
+      "stretch": 1.04
+    },
+    {
+      "text": "(pg 1)",
+      "x": 1480,
+      "y": 121,
+      "font": "LiberationSans-Regular",
+      "size": 30,
+      "stretch": 1.0
+    },
+    {
+      "text": "REVISED NOV. 2007",
+      "x": 115,
+      "y": 177,
+      "font": "LiberationSans-Regular",
+      "size": 12,
+      "stretch": 1.04,
+      "reversed": true
+    },
+    {
+      "text": "ELECTRONICS",
+      "x": 136,
+      "y": 958,
+      "font": "LiberationSans-Bold",
+      "size": 27,
+      "stretch": 0.92
+    },
+    {
+      "text": "BRAIL 1",
+      "x": 1217,
+      "y": 770,
+      "font": "LiberationSans-Bold",
+      "size": 15,
+      "stretch": 0.96
+    },
+    {
+      "text": "BRAIL 2",
+      "x": 1217,
+      "y": 837,
+      "font": "LiberationSans-Bold",
+      "size": 15,
+      "stretch": 0.96
+    },
+    {
+      "text": "url :",
+      "x": 592,
+      "y": 1804,
+      "font": "LiberationSans-Italic",
+      "size": 15,
+      "stretch": 1.08
+    },
+    {
+      "text": "OBSERVATIONS / COMMENTS / OTHER GEAR / UNUSUAL USE OF GEAR",
+      "x": 296,
+      "y": 1857,
+      "font": "LiberationSans-Bold",
+      "size": 19,
+      "stretch": 1.04
+    },
+    {
+      "text": "(write brief notes here and a full description in trip report)",
+      "x": 391,
+      "y": 1882,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 1.04
+    },
+    {
+      "text": "USAGE CODES (for \"USAGE\" columns)",
+      "x": 1177,
+      "y": 1855,
+      "font": "LiberationSans-Bold",
+      "size": 18,
+      "stretch": 1.08
+    }
+  ]
+}
