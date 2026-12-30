@@ -42,6 +42,7 @@ SIZES = {"portrait": (1240, 1754), "landscape": (1754, 1240)}
 TITLES = {
     "PS-1": "General Information",
     "PS-2": "Daily Log",
+    "PS-3": "Set Details",
     "PS-4": "Length measurement",
 }
 LOG_COLUMNS = [
@@ -145,6 +146,18 @@ def regions(spec: dict[str, Any]) -> dict[str, Any]:
             "electronics": _grid(tables["main"], main["labels"]),
             "electronics-new": _grid(tables["new"]),
             "vms-systems": _grid(tables["vms"]),
+        } | {name: _field(box, spec["dpi"]) for name, box in spec["fields"].items()}
+    if spec["form"] == "PS-3":
+        names = {
+            "times": "set-sequence-times",
+            "total": "target-total",
+            "discarded": "target-discarded",
+            "retained": "target-retained",
+            "other": "bycatch-landings",
+        }
+        return {
+            region: _grid(tables[name], spec["tables"][name]["labels"])
+            for name, region in names.items()
         } | {name: _field(box, spec["dpi"]) for name, box in spec["fields"].items()}
     if spec["form"] == "PS-2":
         return {
