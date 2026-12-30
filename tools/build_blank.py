@@ -222,7 +222,7 @@ def build(path: Path, assets: Path = ASSETS, fonts: Path = FONTS) -> Path:
     payload = json.loads(features.read_text(encoding="utf-8"))
     algorithms = payload.pop("algorithms")
     payload |= {"imageFile": png.name, "imageSha256": digest, "algorithms": algorithms}
-    features.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
+    features.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     return png
 
 

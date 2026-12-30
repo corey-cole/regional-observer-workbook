@@ -1,429 +1,3523 @@
-{"note": "Positions are pixels at 200 dpi. Lines are [x0, y0, x1, y1, grey]. Holds printed lines and words only.",
-"revision": "2007", "form": "PS-3", "page": "page1-b", "dpi": 200, "width": 1653, "height": 2330,
-"tables": {"other": {"rows": [787.44, 832.02, 876.51, 920.93, 965.06, 1009.9, 1054.47, 1099.01, 1143.12, 1187.46, 1231.55, 1275.85, 1320.02, 1364.96, 1408.94, 1456.15], "cols": [550.42, 650.98, 750.53, 854.03, 966.13, 1057.92, 1159.96, 1532.65],
-"labels": ["species", "fate", "obs_mt", "obs_cnt", "vessel_mt", "vessel_cnt", "comments"]}, "total": {"rows": [787.5, 831.99, 876.05, 920.4], "cols": [247.95, 349.1, 447.5, 550.42],
-"labels": ["skj", "yft", "bet"]}, "discarded": {"rows": [969.06, 1013.6, 1057.19, 1100.45, 1143.13, 1188.46, 1232.08], "cols": [247.04, 347.96, 446.16, 550.42],
-"labels": ["skj", "yft", "bet"]}, "retained": {"rows": [1321.04, 1365.07, 1406.52], "cols": [249.42, 350.48, 448.9, 550.42],
-"labels": ["skj", "yft", "bet"]}, "times": {"rows": [444.08, 509.0], "cols": [315.12, 514.38, 717.15, 923.9, 1123.08, 1330.99, 1532.65],
-"labels": ["skiff_off", "begin_pursing", "end_pursing", "begin_brailing", "end_brailing", "end_of_set"]}},
-"fields": {"observer-name": [121.43, 185.93, 683.09, 261.01], "vessel-name": [683.09, 185.93, 1248.16, 261.01], "page-number": [1248.16, 185.93, 1408.9, 261.01], "page-count": [1408.9, 185.93, 1532.65, 261.01], "trip-id": [121.43, 261.01, 447.86, 354.86], "set-start-dd": [650.82, 306.06, 716.95, 354.86], "set-start-mm": [716.95, 306.06, 782.1, 354.86], "set-start-yy": [782.1, 306.06, 849.81, 354.86], "set-start-hh": [849.81, 306.06, 922.93, 354.86], "set-start-min": [922.93, 306.06, 988.84, 354.86], "log-set-start-dd": [1194.87, 306.45, 1268.06, 354.86], "log-set-start-mm": [1268.06, 306.45, 1330.07, 354.86], "log-set-start-yy": [1330.07, 306.45, 1397.74, 354.86], "log-set-start-hh": [1397.74, 306.45, 1465.98, 354.86], "log-set-start-min": [1465.98, 306.45, 1532.65, 354.86], "onboard-before-obs-mt": [381.89, 548.04, 547.94, 592.1], "onboard-before-vessel-mt": [381.89, 592.1, 547.94, 650.42], "retained-obs-mt": [750.03, 525.88, 882.41, 570.11], "retained-vessel-mt": [750.03, 570.11, 882.41, 614.46], "onboard-after-obs-mt": [1089.92, 526.05, 1269.92, 570.83], "onboard-after-vessel-mt": [1089.92, 570.83, 1269.92, 614.92], "vessel-tonnage-one-set-yn": [783.42, 614.46, 882.41, 678.06], "total-tuna-catch": [1158.92, 627.5, 1277.5, 694.01], "brail1-sum": [1364.51, 548.52, 1511.95, 614.95], "brail2-sum": [1364.51, 614.95, 1511.95, 678.88], "large-tuna-species": [213.0, 1518.06, 322.0, 1581.86], "large-tuna-percent": [355.0, 1518.93, 470.0, 1581.86], "large-tuna-count": [470.0, 1518.93, 550.42, 1581.86], "total-catch": [750.03, 1467.03, 890.85, 1571.87], "tag-count": [1124.97, 1467.49, 1252.09, 1572.1], "comments": [121.43, 1581.86, 1532.65, 1767.94]},
-"lines": [[118, 85, 1530, 87, 110],
-[118, 165, 1530, 185, 0],
-[118, 260, 1530, 262, 110],
-[651, 305, 989, 307, 110],
-[1195, 305, 1530, 308, 110],
-[118, 352, 1530, 358, 0],
-[316, 393, 1530, 395, 110],
-[316, 443, 1530, 445, 110],
-[118, 506, 1530, 512, 0],
-[382, 547, 548, 549, 110],
-[382, 591, 548, 593, 110],
-[382, 649, 548, 652, 110],
-[751, 525, 882, 527, 110],
-[751, 569, 882, 571, 110],
-[751, 614, 882, 615, 110],
-[783, 677, 882, 679, 110],
-[1090, 525, 1269, 527, 110],
-[1090, 570, 1269, 572, 110],
-[1090, 614, 1269, 616, 110],
-[890, 590, 965, 594, 0],
-[965, 626, 1276, 629, 39],
-[1364, 548, 1512, 549, 110],
-[1364, 614, 1512, 616, 110],
-[1364, 678, 1512, 680, 110],
-[118, 691, 1530, 697, 0],
-[120, 84, 122, 2270, 110],
-[1532, 84, 1534, 2270, 110],
-[682, 185, 684, 261, 107],
-[1247, 185, 1249, 261, 110],
-[447, 261, 449, 351, 110],
-[988, 261, 990, 351, 110],
-[650, 306, 652, 351, 110],
-[716, 306, 718, 351, 110],
-[781, 306, 783, 351, 110],
-[848, 306, 849, 351, 110],
-[851, 306, 852, 351, 110],
-[922, 306, 924, 351, 110],
-[1194, 306, 1196, 351, 110],
-[1267, 306, 1269, 351, 110],
-[1329, 306, 1331, 351, 110],
-[1396, 306, 1397, 351, 110],
-[1398, 306, 1400, 351, 110],
-[1465, 306, 1467, 351, 110],
-[314, 394, 316, 506, 110],
-[513, 394, 515, 506, 110],
-[716, 394, 718, 506, 110],
-[923, 394, 925, 506, 110],
-[1122, 394, 1124, 506, 110],
-[1330, 394, 1332, 506, 110],
-[381, 548, 383, 650, 110],
-[547, 548, 549, 650, 110],
-[749, 526, 751, 614, 110],
-[882, 526, 883, 678, 110],
-[782, 614, 784, 678, 110],
-[1089, 526, 1091, 614, 110],
-[1269, 526, 1271, 614, 110],
-[888, 592, 891, 690, 110],
-[963, 592, 967, 628, 0],
-[1158, 628, 1160, 690, 110],
-[1276, 512, 1279, 690, 110],
-[1364, 548, 1365, 678, 110],
-[1511, 548, 1513, 678, 110],
-[118, 732, 1530, 735, 110],
-[551, 786, 1530, 789, 110],
-[551, 831, 1530, 833, 110],
-[551, 875, 1530, 878, 110],
-[551, 920, 1530, 922, 110],
-[551, 964, 1530, 966, 110],
-[551, 1009, 1530, 1011, 110],
-[551, 1054, 1530, 1055, 110],
-[551, 1098, 1530, 1100, 110],
-[551, 1142, 1530, 1144, 110],
-[551, 1187, 1530, 1188, 110],
-[551, 1231, 1530, 1232, 110],
-[551, 1275, 1530, 1277, 110],
-[551, 1319, 1530, 1321, 110],
-[551, 1364, 1530, 1366, 110],
-[551, 1408, 1530, 1410, 110],
-[551, 1453, 1530, 1459, 0],
-[118, 786, 551, 789, 110],
-[118, 831, 551, 833, 110],
-[118, 875, 551, 877, 92],
-[118, 919, 551, 922, 19],
-[118, 968, 551, 970, 110],
-[118, 1012, 551, 1015, 97],
-[118, 1056, 551, 1058, 110],
-[118, 1099, 551, 1102, 79],
-[118, 1142, 551, 1144, 110],
-[118, 1187, 551, 1190, 80],
-[118, 1230, 551, 1234, 0],
-[118, 1275, 551, 1277, 110],
-[118, 1320, 551, 1322, 110],
-[118, 1364, 551, 1366, 110],
-[118, 1405, 551, 1408, 16],
-[549, 698, 552, 1581, 18],
-[650, 732, 652, 1456, 110],
-[749, 732, 752, 1456, 110],
-[853, 752, 855, 1456, 110],
-[965, 732, 967, 1456, 110],
-[1057, 752, 1059, 1456, 110],
-[1159, 732, 1161, 1456, 110],
-[247, 732, 249, 920, 110],
-[348, 732, 350, 920, 110],
-[447, 732, 448, 920, 110],
-[246, 969, 248, 1232, 110],
-[347, 969, 349, 1232, 110],
-[445, 969, 447, 1232, 110],
-[248, 1276, 251, 1407, 110],
-[349, 1276, 352, 1407, 110],
-[448, 1276, 450, 1407, 110],
-[355, 1449, 551, 1451, 110],
-[355, 1518, 551, 1520, 110],
-[118, 1579, 1530, 1585, 0],
-[354, 1450, 355, 1581, 110],
-[470, 1450, 471, 1581, 110],
-[212, 1520, 213, 1581, 110],
-[322, 1520, 323, 1581, 110],
-[213, 1517, 322, 1519, 110],
-[749, 1467, 751, 1572, 110],
-[890, 1467, 892, 1572, 110],
-[751, 1466, 891, 1468, 110],
-[751, 1571, 891, 1573, 110],
-[1124, 1467, 1126, 1572, 110],
-[1251, 1467, 1253, 1572, 110],
-[1125, 1467, 1252, 1468, 110],
-[1125, 1571, 1252, 1573, 110],
-[919, 1456, 924, 1581, 0],
-[118, 1765, 1530, 1771, 0],
-[1030, 1767, 1032, 2270, 110],
-[118, 2272, 1530, 2274, 110],
-[412, 2175, 414, 2248, 110],
-[714, 2175, 716, 2248, 110],
-[414, 2173, 715, 2175, 110],
-[414, 2247, 715, 2249, 110],
-[1122, 2175, 1124, 2249, 104],
-[1274, 2175, 1276, 2249, 92],
-[1124, 2174, 1275, 2175, 110],
-[1124, 2248, 1275, 2249, 110],
-[1400, 2075, 1402, 2152, 110],
-[1510, 2075, 1512, 2152, 110],
-[1401, 2075, 1512, 2077, 110],
-[1401, 2150, 1512, 2151, 110]],
-"bars": [],
-"arrows": [],
-"ellipses": [],
-"labels": [{"text": "SPC/FFA REGIONAL PURSE SEINE OBSERVER", "x": 355, "y": 93, "font": "LiberationSerif-Bold", "size": 34, "stretch": 0.92},
-{"text": "SET DETAILS", "x": 599, "y": 132, "font": "LiberationSerif-Bold", "size": 34, "stretch": 0.92},
-{"text": "FORM PS - 3", "x": 1321, "y": 112, "font": "LiberationSans-Bold", "size": 31, "stretch": 1.0},
-{"text": "REVISED NOV. 2007", "x": 122, "y": 169, "font": "LiberationSans-Bold", "size": 12, "stretch": 1.08, "reversed": true},
-{"text": "OBSERVER NAME", "x": 123, "y": 191, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "VESSEL NAME", "x": 685, "y": 191, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "PAGE", "x": 1251, "y": 191, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "OF", "x": 1425, "y": 191, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "(SET No.)", "x": 1317, "y": 238, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "OBSERVER TRIP I.D. NUMBER", "x": 123, "y": 266, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "START OF SET DATE AND TIME", "x": 582, "y": 265, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "START OF SET DATE AND TIME", "x": 1124, "y": 265, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "DD", "x": 670, "y": 288, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "MM", "x": 734, "y": 289, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "YY", "x": 803, "y": 288, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "hh", "x": 874, "y": 288, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "mm", "x": 940, "y": 291, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "DD", "x": 1218, "y": 289, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "MM", "x": 1283, "y": 289, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "YY", "x": 1351, "y": 289, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "hh", "x": 1422, "y": 289, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "mm", "x": 1483, "y": 291, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "OBSERVER:", "x": 491, "y": 296, "font": "LiberationSerif-Regular", "size": 21, "stretch": 1.0},
-{"text": "(see PS-2)", "x": 507, "y": 322, "font": "LiberationSerif-Regular", "size": 21, "stretch": 0.96},
-{"text": "VESSEL LOG:", "x": 1026, "y": 309, "font": "LiberationSerif-Regular", "size": 21, "stretch": 1.0},
-{"text": "SET SEQUENCE TIMES", "x": 140, "y": 365, "font": "LiberationSerif-Bold", "size": 29, "stretch": 0.92},
-{"text": "EVENT:", "x": 177, "y": 410, "font": "LiberationSerif-Regular", "size": 21, "stretch": 1.04},
-{"text": "TIME:", "x": 187, "y": 466, "font": "LiberationSerif-Regular", "size": 21, "stretch": 1.0},
-{"text": "START OF SET", "x": 351, "y": 399, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "BEGIN PURSING", "x": 543, "y": 398, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "END PURSING", "x": 756, "y": 399, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "BEGIN", "x": 992, "y": 399, "font": "LiberationSans-Regular", "size": 19, "stretch": 1.0},
-{"text": "END", "x": 1208, "y": 400, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "END OF SET", "x": 1376, "y": 399, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "(SKIFF OFF)", "x": 362, "y": 422, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "(WINCH ON)", "x": 562, "y": 421, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "(RINGS UP)", "x": 770, "y": 421, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "BRAILING", "x": 979, "y": 422, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "BRAILING", "x": 1184, "y": 422, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "(SKIFF ON BOARD)", "x": 1348, "y": 422, "font": "LiberationSans-Regular", "size": 19, "stretch": 0.96},
-{"text": "CUMULATIVE CATCH ONBOARD", "x": 123, "y": 519, "font": "LiberationSerif-Bold", "size": 29, "stretch": 0.92},
-{"text": "(mT)", "x": 568, "y": 518, "font": "LiberationSerif-Bold", "size": 29, "stretch": 0.88},
-{"text": "(a)", "x": 124, "y": 553, "font": "LiberationSans-Regular", "size": 25, "stretch": 1.04},
-{"text": "+ (b)", "x": 564, "y": 554, "font": "LiberationSans-Regular", "size": 25, "stretch": 1.04},
-{"text": "= (c)", "x": 905, "y": 554, "font": "LiberationSans-Regular", "size": 25, "stretch": 1.04},
-{"text": "ONBOARD TOTAL", "x": 194, "y": 561, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "BEFORE THIS SET", "x": 191, "y": 584, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "TOTAL", "x": 653, "y": 527, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "TONNAGE", "x": 641, "y": 553, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "RETAINED", "x": 640, "y": 576, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "THIS SET", "x": 644, "y": 599, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "NEW", "x": 1004, "y": 526, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "ONBOARD", "x": 980, "y": 550, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "TOTAL", "x": 997, "y": 573, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "((a) + (b))", "x": 988, "y": 597, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "(c) from previous PS-3", "x": 158, "y": 633, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "+ / - fish transfers onto or off vessel between sets", "x": 134, "y": 663, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Is this vessel tonnage", "x": 582, "y": 632, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "only from this one set ?", "x": 574, "y": 655, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "obs", "x": 385, "y": 553, "font": "LiberationSans-Regular", "size": 16, "stretch": 1.08},
-{"text": "ves", "x": 385, "y": 600, "font": "LiberationSans-Regular", "size": 16, "stretch": 1.04},
-{"text": "obs", "x": 753, "y": 531, "font": "LiberationSans-Regular", "size": 16, "stretch": 1.08},
-{"text": "ves", "x": 753, "y": 578, "font": "LiberationSans-Regular", "size": 16, "stretch": 1.08},
-{"text": "obs", "x": 1093, "y": 531, "font": "LiberationSans-Regular", "size": 16, "stretch": 1.08},
-{"text": "ves", "x": 1092, "y": 578, "font": "LiberationSans-Regular", "size": 16, "stretch": 1.12},
-{"text": "mT", "x": 1241, "y": 663, "font": "LiberationSans-Regular", "size": 16, "stretch": 1.12},
-{"text": "Y / N", "x": 797, "y": 634, "font": "LiberationSerif-Bold", "size": 32, "stretch": 1.0},
-{"text": "OBS", "x": 901, "y": 601, "font": "LiberationSerif-Bold", "size": 28, "stretch": 0.92},
-{"text": "TOTAL TUNA THIS SET", "x": 896, "y": 637, "font": "LiberationSerif-Bold", "size": 24, "stretch": 0.96},
-{"text": "total catch minus other species", "x": 901, "y": 666, "font": "LiberationSerif-Bold", "size": 19, "stretch": 1.0},
-{"text": "SUM OF ALL BRAILS", "x": 1302, "y": 522, "font": "LiberationSans-Bold", "size": 20, "stretch": 1.04},
-{"text": "see", "x": 1308, "y": 582, "font": "LiberationSans-Bold", "size": 16, "stretch": 1.08},
-{"text": "PS-4", "x": 1303, "y": 603, "font": "LiberationSans-Bold", "size": 16, "stretch": 1.08},
-{"text": "BRAIL", "x": 1372, "y": 562, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "1", "x": 1393, "y": 586, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BRAIL", "x": 1372, "y": 627, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "2", "x": 1394, "y": 651, "font": "LiberationSans-Regular", "size": 18, "stretch": 0.96},
-{"text": "TOTAL", "x": 142, "y": 704, "font": "LiberationSans-Bold", "size": 27, "stretch": 1.08},
-{"text": "DISCARDED", "x": 145, "y": 938, "font": "LiberationSans-Bold", "size": 27, "stretch": 1.04},
-{"text": "RETAINED", "x": 144, "y": 1243, "font": "LiberationSans-Bold", "size": 27, "stretch": 1.08},
-{"text": "LARGE", "x": 148, "y": 1416, "font": "LiberationSans-Bold", "size": 27, "stretch": 1.0},
-{"text": "SKJ - YFT - BET", "x": 331, "y": 705, "font": "LiberationSerif-Bold", "size": 26, "stretch": 1.0},
-{"text": "SKJ - YFT - BET", "x": 327, "y": 938, "font": "LiberationSerif-Bold", "size": 26, "stretch": 1.0},
-{"text": "OTHER SPECIES", "x": 575, "y": 705, "font": "LiberationSerif-Bold", "size": 26, "stretch": 1.0},
-{"text": "SKJ - YFT -", "x": 384, "y": 1229, "font": "LiberationSerif-Bold", "size": 25, "stretch": 1.08},
-{"text": "BET", "x": 474, "y": 1260, "font": "LiberationSerif-Bold", "size": 25, "stretch": 1.04},
-{"text": "TUNA IN", "x": 415, "y": 1403, "font": "LiberationSerif-Bold", "size": 25, "stretch": 1.08},
-{"text": "CATCH", "x": 433, "y": 1433, "font": "LiberationSerif-Bold", "size": 25, "stretch": 1.08},
-{"text": "SPECIES", "x": 143, "y": 752, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "SPECIES", "x": 562, "y": 740, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "CODE", "x": 575, "y": 764, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "FATE", "x": 676, "y": 740, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.12},
-{"text": "CODE", "x": 673, "y": 764, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "OBSERVER", "x": 806, "y": 740, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "(mT)", "x": 786, "y": 763, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "NUMBER", "x": 866, "y": 764, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "VESSEL LOG", "x": 1001, "y": 741, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.12},
-{"text": "(mT)", "x": 987, "y": 764, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "NUMBER", "x": 1066, "y": 764, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "COMMENTS", "x": 1295, "y": 753, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "SKJ", "x": 279, "y": 751, "font": "LiberationSerif-Regular", "size": 22, "stretch": 1.04},
-{"text": "YFT", "x": 377, "y": 751, "font": "LiberationSerif-Regular", "size": 22, "stretch": 1.04},
-{"text": "BET", "x": 474, "y": 751, "font": "LiberationSerif-Regular", "size": 22, "stretch": 1.08},
-{"text": "RWW", "x": 268, "y": 1289, "font": "LiberationSerif-Regular", "size": 22, "stretch": 1.12},
-{"text": "RWW", "x": 368, "y": 1289, "font": "LiberationSerif-Regular", "size": 22, "stretch": 1.12},
-{"text": "RWW", "x": 466, "y": 1289, "font": "LiberationSerif-Regular", "size": 22, "stretch": 1.12},
-{"text": "YES / NO", "x": 143, "y": 802, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "OBS (mT)", "x": 142, "y": 889, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "YES/NO", "x": 148, "y": 983, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "FATE", "x": 161, "y": 1028, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "FATE", "x": 162, "y": 1116, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "FATE", "x": 163, "y": 1292, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.08},
-{"text": "OBS (mT)", "x": 146, "y": 1072, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.0},
-{"text": "OBS (mT)", "x": 147, "y": 1160, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.0},
-{"text": "OBS (mT)", "x": 146, "y": 1336, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "SPECIES:", "x": 135, "y": 1538, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.0},
-{"text": "COMMENTS", "x": 126, "y": 1591, "font": "LiberationSans-Regular", "size": 17, "stretch": 1.04},
-{"text": "approx. %", "x": 137, "y": 845, "font": "LiberationSerif-Regular", "size": 23, "stretch": 1.0},
-{"text": "VES (mT)", "x": 147, "y": 1202, "font": "LiberationSans-Bold", "size": 16, "stretch": 1.08},
-{"text": "VES (mT)", "x": 148, "y": 1378, "font": "LiberationSans-Bold", "size": 16, "stretch": 1.08},
-{"text": "> 80 cm", "x": 171, "y": 1458, "font": "LiberationSerif-Bold", "size": 27, "stretch": 1.08},
-{"text": "(> 9kg / > 20lb)", "x": 148, "y": 1490, "font": "LiberationSerif-Regular", "size": 25, "stretch": 1.0},
-{"text": "approx.", "x": 336, "y": 1473, "font": "LiberationSerif-Bold", "size": 17, "stretch": 0.96, "rotate": 90},
-{"text": "% of wgt.", "x": 364, "y": 1460, "font": "LiberationSerif-Regular", "size": 23, "stretch": 1.04},
-{"text": "of all tuna", "x": 365, "y": 1489, "font": "LiberationSerif-Regular", "size": 23, "stretch": 1.04},
-{"text": "No.", "x": 486, "y": 1471, "font": "LiberationSerif-Bold", "size": 33, "stretch": 1.04},
-{"text": "%", "x": 433, "y": 1534, "font": "LiberationSerif-Bold", "size": 34, "stretch": 1.08},
-{"text": "TOTAL CATCH", "x": 569, "y": 1483, "font": "LiberationSans-Bold", "size": 24, "stretch": 1.0},
-{"text": "TAGS", "x": 992, "y": 1483, "font": "LiberationSans-Bold", "size": 24, "stretch": 1.0},
-{"text": "mT", "x": 842, "y": 1524, "font": "LiberationSans-Bold", "size": 29, "stretch": 1.0},
-{"text": "(all species,", "x": 597, "y": 1513, "font": "LiberationSans-Regular", "size": 19, "stretch": 1.08},
-{"text": "including discards)", "x": 567, "y": 1538, "font": "LiberationSans-Regular", "size": 19, "stretch": 1.08},
-{"text": "How many tags", "x": 953, "y": 1514, "font": "LiberationSans-Regular", "size": 19, "stretch": 1.08},
-{"text": "were recovered ?", "x": 944, "y": 1539, "font": "LiberationSans-Regular", "size": 19, "stretch": 1.08},
-{"text": "(Record sp. & tag Nos", "x": 1287, "y": 1480, "font": "LiberationSerif-Italic", "size": 23, "stretch": 1.0},
-{"text": "below in comments", "x": 1301, "y": 1511, "font": "LiberationSerif-Italic", "size": 23, "stretch": 1.0},
-{"text": "Fill tag recovery forms!)", "x": 1275, "y": 1540, "font": "LiberationSerif-Italic", "size": 23, "stretch": 1.0},
-{"text": "SPECIES CODES", "x": 494, "y": 1778, "font": "LiberationSerif-Bold", "size": 20, "stretch": 1.04},
-{"text": "FATE CODES", "x": 1220, "y": 1779, "font": "LiberationSerif-Bold", "size": 20, "stretch": 1.04},
-{"text": "Marine mammal and turtle codes", "x": 432, "y": 2191, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "are available on Form GEN-2", "x": 445, "y": 2214, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "ESC =", "x": 1430, "y": 2093, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Escaped", "x": 1420, "y": 2116, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "SKJ", "x": 129, "y": 1806, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Skipjack", "x": 184, "y": 1805, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "YFT", "x": 129, "y": 1830, "font": "LiberationSans-Regular", "size": 18, "stretch": 0.96},
-{"text": "Yellowfin tuna", "x": 184, "y": 1830, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BET", "x": 129, "y": 1855, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Bigeye tuna", "x": 184, "y": 1855, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "FRI", "x": 129, "y": 1904, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Frigate tuna", "x": 184, "y": 1904, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BLT", "x": 129, "y": 1929, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Bullet tuna", "x": 184, "y": 1929, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "KAW", "x": 130, "y": 1954, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Kawakawa", "x": 184, "y": 1954, "font": "LiberationSans-Regular", "size": 18, "stretch": 0.96},
-{"text": "ALB", "x": 124, "y": 2005, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Albacore", "x": 184, "y": 2004, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "WAH", "x": 129, "y": 2054, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Wahoo", "x": 184, "y": 2054, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "BUM", "x": 129, "y": 2105, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Blue marlin", "x": 185, "y": 2104, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BLM", "x": 129, "y": 2130, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Black marlin", "x": 184, "y": 2129, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "MLS", "x": 129, "y": 2154, "font": "LiberationSans-Regular", "size": 18, "stretch": 0.96},
-{"text": "Striped marlin", "x": 185, "y": 2153, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "SFA", "x": 129, "y": 2178, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Sailfish", "x": 184, "y": 2178, "font": "LiberationSans-Regular", "size": 18, "stretch": 0.96},
-{"text": "SSP", "x": 128, "y": 2203, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Short billed spearfish", "x": 185, "y": 2202, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "SWO", "x": 128, "y": 2227, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Broadbill swordfish", "x": 184, "y": 2227, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "ABU", "x": 422, "y": 1806, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Sergeant major", "x": 471, "y": 1805, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "AMX", "x": 422, "y": 1831, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Amberjack", "x": 472, "y": 1830, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BAR", "x": 422, "y": 1855, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Barracudas", "x": 471, "y": 1855, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BAT", "x": 421, "y": 1880, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Batfishes", "x": 471, "y": 1880, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "CXS", "x": 421, "y": 1904, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Bigeye trevally", "x": 470, "y": 1904, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DOL", "x": 421, "y": 1929, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Mahi  mahi", "x": 470, "y": 1929, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "RRU", "x": 421, "y": 1954, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Rainbow runners", "x": 470, "y": 1954, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "FLF", "x": 421, "y": 1979, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "File fish", "x": 470, "y": 1979, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "TRI", "x": 421, "y": 2004, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Trigger fishes", "x": 470, "y": 2004, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "KYC", "x": 421, "y": 2029, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Drummer", "x": 471, "y": 2029, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "MSD", "x": 421, "y": 2054, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Mackerel scad", "x": 470, "y": 2054, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "PSC", "x": 421, "y": 2079, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Man - o - war fish", "x": 470, "y": 2079, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "LOB", "x": 421, "y": 2104, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Triple tail", "x": 470, "y": 2104, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BRZ", "x": 421, "y": 2129, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Pomfrets / ocean breams", "x": 470, "y": 2129, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "OCS", "x": 724, "y": 1806, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Oceanic whitetip", "x": 785, "y": 1805, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BSH", "x": 724, "y": 1830, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Blue whaler shark", "x": 785, "y": 1830, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "FAL", "x": 724, "y": 1855, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Silky shark", "x": 785, "y": 1855, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "MAK", "x": 723, "y": 1880, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Mako shark", "x": 785, "y": 1880, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "SPN", "x": 722, "y": 1904, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Hammerhead sharks", "x": 785, "y": 1904, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "THR", "x": 723, "y": 1929, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Thresher sharks", "x": 784, "y": 1929, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "RHN", "x": 723, "y": 1954, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Whale shark", "x": 784, "y": 1954, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "MAN", "x": 723, "y": 1979, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Manta ray", "x": 784, "y": 1979, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "MOX", "x": 723, "y": 2004, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Sunfish", "x": 785, "y": 2004, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "SQU", "x": 723, "y": 2029, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Squid", "x": 785, "y": 2029, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "FRZ", "x": 722, "y": 2054, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Frigate and bullet tuna", "x": 785, "y": 2053, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "TUN", "x": 722, "y": 2079, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Tuna (unidentified)", "x": 785, "y": 2079, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "TRE", "x": 722, "y": 2104, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Trevally (unidentified)", "x": 783, "y": 2104, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "UNS", "x": 722, "y": 2129, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Fish (unidentified)", "x": 785, "y": 2128, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "BIZ", "x": 722, "y": 2203, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Bird (unidentified)", "x": 784, "y": 2202, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "RWW", "x": 1064, "y": 1806, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Retained", "x": 1127, "y": 1806, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "RHG", "x": 1065, "y": 1831, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Retained", "x": 1127, "y": 1831, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "RGG", "x": 1065, "y": 1855, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Retained - gilled and gutted (kept for sale)", "x": 1128, "y": 1856, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "RPT", "x": 1065, "y": 1880, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Retained", "x": 1126, "y": 1880, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "RCC", "x": 1065, "y": 1905, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Retained", "x": 1126, "y": 1905, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "ROR", "x": 1064, "y": 1929, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Retained", "x": 1126, "y": 1930, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "RFR", "x": 1065, "y": 1954, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Retained trunk - fins retained (shark only)", "x": 1127, "y": 1955, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DFR", "x": 1065, "y": 1979, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Discarded trunk - fins retained (shark only)", "x": 1127, "y": 1979, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DTS", "x": 1064, "y": 2004, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Discarded - too small (tuna  only)", "x": 1127, "y": 2004, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DGD", "x": 1065, "y": 2029, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Discarded - gear damage (tuna only)", "x": 1127, "y": 2029, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DVF", "x": 1065, "y": 2054, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Discarded - vessel fully loaded", "x": 1126, "y": 2054, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DUS", "x": 1065, "y": 2079, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Discarded - unwanted species", "x": 1127, "y": 2079, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DSD", "x": 1065, "y": 2104, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Discarded - shark damage", "x": 1127, "y": 2104, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DWD", "x": 1064, "y": 2129, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Discarded - whale damage", "x": 1126, "y": 2129, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DPQ", "x": 1064, "y": 2153, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "Discarded - poor quality", "x": 1126, "y": 2153, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DPA -", "x": 1064, "y": 2178, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Discarded", "x": 1126, "y": 2179, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DPD -", "x": 1064, "y": 2203, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DPU -", "x": 1064, "y": 2227, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "DOR", "x": 1063, "y": 2252, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.04},
-{"text": "Discarded - other reasons (specify)", "x": 1126, "y": 2252, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "- whole weight", "x": 1211, "y": 1806, "font": "LiberationSans-Regular", "size": 18, "stretch": 0.96},
-{"text": "- headed and gutted (billfish only)", "x": 1210, "y": 1831, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "- partial  (e.g. fillet, loin)", "x": 1209, "y": 1881, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "- crew consumption (onboard)", "x": 1209, "y": 1905, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "- other reason (specify)", "x": 1208, "y": 1930, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "- alive (DPA)", "x": 1282, "y": 2179, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "- dead (DPD)", "x": 1283, "y": 2203, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "- unknown condition (DPU)", "x": 1284, "y": 2227, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "- species of", "x": 1142, "y": 2202, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0},
-{"text": "special interest", "x": 1136, "y": 2226, "font": "LiberationSans-Regular", "size": 18, "stretch": 1.0}]}
+{
+  "note": "Positions are pixels at 200 dpi. Lines are [x0, y0, x1, y1, grey]. Holds printed lines and words only.",
+  "revision": "2007",
+  "form": "PS-3",
+  "page": "page1-b",
+  "dpi": 200,
+  "width": 1653,
+  "height": 2330,
+  "tables": {
+    "other": {
+      "rows": [
+        787.44,
+        832.02,
+        876.51,
+        920.93,
+        965.06,
+        1009.9,
+        1054.47,
+        1099.01,
+        1143.12,
+        1187.46,
+        1231.55,
+        1275.85,
+        1320.02,
+        1364.96,
+        1408.94,
+        1456.15
+      ],
+      "cols": [
+        550.42,
+        650.98,
+        750.53,
+        854.03,
+        966.13,
+        1057.92,
+        1159.96,
+        1532.65
+      ],
+      "labels": [
+        "species",
+        "fate",
+        "obs_mt",
+        "obs_cnt",
+        "vessel_mt",
+        "vessel_cnt",
+        "comments"
+      ]
+    },
+    "total": {
+      "rows": [
+        787.5,
+        831.99,
+        876.05,
+        920.4
+      ],
+      "cols": [
+        247.95,
+        349.1,
+        447.5,
+        550.42
+      ],
+      "labels": [
+        "skj",
+        "yft",
+        "bet"
+      ]
+    },
+    "discarded": {
+      "rows": [
+        969.06,
+        1013.6,
+        1057.19,
+        1100.45,
+        1143.13,
+        1188.46,
+        1232.08
+      ],
+      "cols": [
+        247.04,
+        347.96,
+        446.16,
+        550.42
+      ],
+      "labels": [
+        "skj",
+        "yft",
+        "bet"
+      ]
+    },
+    "retained": {
+      "rows": [
+        1321.04,
+        1365.07,
+        1406.52
+      ],
+      "cols": [
+        249.42,
+        350.48,
+        448.9,
+        550.42
+      ],
+      "labels": [
+        "skj",
+        "yft",
+        "bet"
+      ]
+    },
+    "times": {
+      "rows": [
+        444.08,
+        509.0
+      ],
+      "cols": [
+        315.12,
+        514.38,
+        717.15,
+        923.9,
+        1123.08,
+        1330.99,
+        1532.65
+      ],
+      "labels": [
+        "skiff_off",
+        "begin_pursing",
+        "end_pursing",
+        "begin_brailing",
+        "end_brailing",
+        "end_of_set"
+      ]
+    }
+  },
+  "fields": {
+    "observer-name": [
+      121.43,
+      185.93,
+      683.09,
+      261.01
+    ],
+    "vessel-name": [
+      683.09,
+      185.93,
+      1248.16,
+      261.01
+    ],
+    "page-number": [
+      1248.16,
+      185.93,
+      1408.9,
+      261.01
+    ],
+    "page-count": [
+      1408.9,
+      185.93,
+      1532.65,
+      261.01
+    ],
+    "trip-id": [
+      121.43,
+      261.01,
+      447.86,
+      354.86
+    ],
+    "set-start-dd": [
+      650.82,
+      306.06,
+      716.95,
+      354.86
+    ],
+    "set-start-mm": [
+      716.95,
+      306.06,
+      782.1,
+      354.86
+    ],
+    "set-start-yy": [
+      782.1,
+      306.06,
+      849.81,
+      354.86
+    ],
+    "set-start-hh": [
+      849.81,
+      306.06,
+      922.93,
+      354.86
+    ],
+    "set-start-min": [
+      922.93,
+      306.06,
+      988.84,
+      354.86
+    ],
+    "log-set-start-dd": [
+      1194.87,
+      306.45,
+      1268.06,
+      354.86
+    ],
+    "log-set-start-mm": [
+      1268.06,
+      306.45,
+      1330.07,
+      354.86
+    ],
+    "log-set-start-yy": [
+      1330.07,
+      306.45,
+      1397.74,
+      354.86
+    ],
+    "log-set-start-hh": [
+      1397.74,
+      306.45,
+      1465.98,
+      354.86
+    ],
+    "log-set-start-min": [
+      1465.98,
+      306.45,
+      1532.65,
+      354.86
+    ],
+    "onboard-before-obs-mt": [
+      381.89,
+      548.04,
+      547.94,
+      592.1
+    ],
+    "onboard-before-vessel-mt": [
+      381.89,
+      592.1,
+      547.94,
+      650.42
+    ],
+    "retained-obs-mt": [
+      750.03,
+      525.88,
+      882.41,
+      570.11
+    ],
+    "retained-vessel-mt": [
+      750.03,
+      570.11,
+      882.41,
+      614.46
+    ],
+    "onboard-after-obs-mt": [
+      1089.92,
+      526.05,
+      1269.92,
+      570.83
+    ],
+    "onboard-after-vessel-mt": [
+      1089.92,
+      570.83,
+      1269.92,
+      614.92
+    ],
+    "vessel-tonnage-one-set-yn": [
+      783.42,
+      614.46,
+      882.41,
+      678.06
+    ],
+    "total-tuna-catch": [
+      1158.92,
+      627.5,
+      1277.5,
+      694.01
+    ],
+    "brail1-sum": [
+      1364.51,
+      548.52,
+      1511.95,
+      614.95
+    ],
+    "brail2-sum": [
+      1364.51,
+      614.95,
+      1511.95,
+      678.88
+    ],
+    "large-tuna-species": [
+      213.0,
+      1518.06,
+      322.0,
+      1581.86
+    ],
+    "large-tuna-percent": [
+      355.0,
+      1518.93,
+      470.0,
+      1581.86
+    ],
+    "large-tuna-count": [
+      470.0,
+      1518.93,
+      550.42,
+      1581.86
+    ],
+    "total-catch": [
+      750.03,
+      1467.03,
+      890.85,
+      1571.87
+    ],
+    "tag-count": [
+      1124.97,
+      1467.49,
+      1252.09,
+      1572.1
+    ],
+    "comments": [
+      121.43,
+      1581.86,
+      1532.65,
+      1767.94
+    ]
+  },
+  "lines": [
+    [
+      118,
+      85,
+      1530,
+      87,
+      110
+    ],
+    [
+      118,
+      165,
+      1530,
+      185,
+      0
+    ],
+    [
+      118,
+      260,
+      1530,
+      262,
+      110
+    ],
+    [
+      651,
+      305,
+      989,
+      307,
+      110
+    ],
+    [
+      1195,
+      305,
+      1530,
+      308,
+      110
+    ],
+    [
+      118,
+      352,
+      1530,
+      358,
+      0
+    ],
+    [
+      316,
+      393,
+      1530,
+      395,
+      110
+    ],
+    [
+      316,
+      443,
+      1530,
+      445,
+      110
+    ],
+    [
+      118,
+      506,
+      1530,
+      512,
+      0
+    ],
+    [
+      382,
+      547,
+      548,
+      549,
+      110
+    ],
+    [
+      382,
+      591,
+      548,
+      593,
+      110
+    ],
+    [
+      382,
+      649,
+      548,
+      652,
+      110
+    ],
+    [
+      751,
+      525,
+      882,
+      527,
+      110
+    ],
+    [
+      751,
+      569,
+      882,
+      571,
+      110
+    ],
+    [
+      751,
+      614,
+      882,
+      615,
+      110
+    ],
+    [
+      783,
+      677,
+      882,
+      679,
+      110
+    ],
+    [
+      1090,
+      525,
+      1269,
+      527,
+      110
+    ],
+    [
+      1090,
+      570,
+      1269,
+      572,
+      110
+    ],
+    [
+      1090,
+      614,
+      1269,
+      616,
+      110
+    ],
+    [
+      890,
+      590,
+      965,
+      594,
+      0
+    ],
+    [
+      965,
+      626,
+      1276,
+      629,
+      39
+    ],
+    [
+      1364,
+      548,
+      1512,
+      549,
+      110
+    ],
+    [
+      1364,
+      614,
+      1512,
+      616,
+      110
+    ],
+    [
+      1364,
+      678,
+      1512,
+      680,
+      110
+    ],
+    [
+      118,
+      691,
+      1530,
+      697,
+      0
+    ],
+    [
+      120,
+      84,
+      122,
+      2270,
+      110
+    ],
+    [
+      1532,
+      84,
+      1534,
+      2270,
+      110
+    ],
+    [
+      682,
+      185,
+      684,
+      261,
+      107
+    ],
+    [
+      1247,
+      185,
+      1249,
+      261,
+      110
+    ],
+    [
+      447,
+      261,
+      449,
+      351,
+      110
+    ],
+    [
+      988,
+      261,
+      990,
+      351,
+      110
+    ],
+    [
+      650,
+      306,
+      652,
+      351,
+      110
+    ],
+    [
+      716,
+      306,
+      718,
+      351,
+      110
+    ],
+    [
+      781,
+      306,
+      783,
+      351,
+      110
+    ],
+    [
+      848,
+      306,
+      849,
+      351,
+      110
+    ],
+    [
+      851,
+      306,
+      852,
+      351,
+      110
+    ],
+    [
+      922,
+      306,
+      924,
+      351,
+      110
+    ],
+    [
+      1194,
+      306,
+      1196,
+      351,
+      110
+    ],
+    [
+      1267,
+      306,
+      1269,
+      351,
+      110
+    ],
+    [
+      1329,
+      306,
+      1331,
+      351,
+      110
+    ],
+    [
+      1396,
+      306,
+      1397,
+      351,
+      110
+    ],
+    [
+      1398,
+      306,
+      1400,
+      351,
+      110
+    ],
+    [
+      1465,
+      306,
+      1467,
+      351,
+      110
+    ],
+    [
+      314,
+      394,
+      316,
+      506,
+      110
+    ],
+    [
+      513,
+      394,
+      515,
+      506,
+      110
+    ],
+    [
+      716,
+      394,
+      718,
+      506,
+      110
+    ],
+    [
+      923,
+      394,
+      925,
+      506,
+      110
+    ],
+    [
+      1122,
+      394,
+      1124,
+      506,
+      110
+    ],
+    [
+      1330,
+      394,
+      1332,
+      506,
+      110
+    ],
+    [
+      381,
+      548,
+      383,
+      650,
+      110
+    ],
+    [
+      547,
+      548,
+      549,
+      650,
+      110
+    ],
+    [
+      749,
+      526,
+      751,
+      614,
+      110
+    ],
+    [
+      882,
+      526,
+      883,
+      678,
+      110
+    ],
+    [
+      782,
+      614,
+      784,
+      678,
+      110
+    ],
+    [
+      1089,
+      526,
+      1091,
+      614,
+      110
+    ],
+    [
+      1269,
+      526,
+      1271,
+      614,
+      110
+    ],
+    [
+      888,
+      592,
+      891,
+      690,
+      110
+    ],
+    [
+      963,
+      592,
+      967,
+      628,
+      0
+    ],
+    [
+      1158,
+      628,
+      1160,
+      690,
+      110
+    ],
+    [
+      1276,
+      512,
+      1279,
+      690,
+      110
+    ],
+    [
+      1364,
+      548,
+      1365,
+      678,
+      110
+    ],
+    [
+      1511,
+      548,
+      1513,
+      678,
+      110
+    ],
+    [
+      118,
+      732,
+      1530,
+      735,
+      110
+    ],
+    [
+      551,
+      786,
+      1530,
+      789,
+      110
+    ],
+    [
+      551,
+      831,
+      1530,
+      833,
+      110
+    ],
+    [
+      551,
+      875,
+      1530,
+      878,
+      110
+    ],
+    [
+      551,
+      920,
+      1530,
+      922,
+      110
+    ],
+    [
+      551,
+      964,
+      1530,
+      966,
+      110
+    ],
+    [
+      551,
+      1009,
+      1530,
+      1011,
+      110
+    ],
+    [
+      551,
+      1054,
+      1530,
+      1055,
+      110
+    ],
+    [
+      551,
+      1098,
+      1530,
+      1100,
+      110
+    ],
+    [
+      551,
+      1142,
+      1530,
+      1144,
+      110
+    ],
+    [
+      551,
+      1187,
+      1530,
+      1188,
+      110
+    ],
+    [
+      551,
+      1231,
+      1530,
+      1232,
+      110
+    ],
+    [
+      551,
+      1275,
+      1530,
+      1277,
+      110
+    ],
+    [
+      551,
+      1319,
+      1530,
+      1321,
+      110
+    ],
+    [
+      551,
+      1364,
+      1530,
+      1366,
+      110
+    ],
+    [
+      551,
+      1408,
+      1530,
+      1410,
+      110
+    ],
+    [
+      551,
+      1453,
+      1530,
+      1459,
+      0
+    ],
+    [
+      118,
+      786,
+      551,
+      789,
+      110
+    ],
+    [
+      118,
+      831,
+      551,
+      833,
+      110
+    ],
+    [
+      118,
+      875,
+      551,
+      877,
+      92
+    ],
+    [
+      118,
+      919,
+      551,
+      922,
+      19
+    ],
+    [
+      118,
+      968,
+      551,
+      970,
+      110
+    ],
+    [
+      118,
+      1012,
+      551,
+      1015,
+      97
+    ],
+    [
+      118,
+      1056,
+      551,
+      1058,
+      110
+    ],
+    [
+      118,
+      1099,
+      551,
+      1102,
+      79
+    ],
+    [
+      118,
+      1142,
+      551,
+      1144,
+      110
+    ],
+    [
+      118,
+      1187,
+      551,
+      1190,
+      80
+    ],
+    [
+      118,
+      1230,
+      551,
+      1234,
+      0
+    ],
+    [
+      118,
+      1275,
+      551,
+      1277,
+      110
+    ],
+    [
+      118,
+      1320,
+      551,
+      1322,
+      110
+    ],
+    [
+      118,
+      1364,
+      551,
+      1366,
+      110
+    ],
+    [
+      118,
+      1405,
+      551,
+      1408,
+      16
+    ],
+    [
+      549,
+      698,
+      552,
+      1581,
+      18
+    ],
+    [
+      650,
+      732,
+      652,
+      1456,
+      110
+    ],
+    [
+      749,
+      732,
+      752,
+      1456,
+      110
+    ],
+    [
+      853,
+      752,
+      855,
+      1456,
+      110
+    ],
+    [
+      965,
+      732,
+      967,
+      1456,
+      110
+    ],
+    [
+      1057,
+      752,
+      1059,
+      1456,
+      110
+    ],
+    [
+      1159,
+      732,
+      1161,
+      1456,
+      110
+    ],
+    [
+      247,
+      732,
+      249,
+      920,
+      110
+    ],
+    [
+      348,
+      732,
+      350,
+      920,
+      110
+    ],
+    [
+      447,
+      732,
+      448,
+      920,
+      110
+    ],
+    [
+      246,
+      969,
+      248,
+      1232,
+      110
+    ],
+    [
+      347,
+      969,
+      349,
+      1232,
+      110
+    ],
+    [
+      445,
+      969,
+      447,
+      1232,
+      110
+    ],
+    [
+      248,
+      1276,
+      251,
+      1407,
+      110
+    ],
+    [
+      349,
+      1276,
+      352,
+      1407,
+      110
+    ],
+    [
+      448,
+      1276,
+      450,
+      1407,
+      110
+    ],
+    [
+      355,
+      1449,
+      551,
+      1451,
+      110
+    ],
+    [
+      355,
+      1518,
+      551,
+      1520,
+      110
+    ],
+    [
+      118,
+      1579,
+      1530,
+      1585,
+      0
+    ],
+    [
+      354,
+      1450,
+      355,
+      1581,
+      110
+    ],
+    [
+      470,
+      1450,
+      471,
+      1581,
+      110
+    ],
+    [
+      212,
+      1520,
+      213,
+      1581,
+      110
+    ],
+    [
+      322,
+      1520,
+      323,
+      1581,
+      110
+    ],
+    [
+      213,
+      1517,
+      322,
+      1519,
+      110
+    ],
+    [
+      749,
+      1467,
+      751,
+      1572,
+      110
+    ],
+    [
+      890,
+      1467,
+      892,
+      1572,
+      110
+    ],
+    [
+      751,
+      1466,
+      891,
+      1468,
+      110
+    ],
+    [
+      751,
+      1571,
+      891,
+      1573,
+      110
+    ],
+    [
+      1124,
+      1467,
+      1126,
+      1572,
+      110
+    ],
+    [
+      1251,
+      1467,
+      1253,
+      1572,
+      110
+    ],
+    [
+      1125,
+      1467,
+      1252,
+      1468,
+      110
+    ],
+    [
+      1125,
+      1571,
+      1252,
+      1573,
+      110
+    ],
+    [
+      919,
+      1456,
+      924,
+      1581,
+      0
+    ],
+    [
+      118,
+      1765,
+      1530,
+      1771,
+      0
+    ],
+    [
+      1030,
+      1767,
+      1032,
+      2270,
+      110
+    ],
+    [
+      118,
+      2272,
+      1530,
+      2274,
+      110
+    ],
+    [
+      412,
+      2175,
+      414,
+      2248,
+      110
+    ],
+    [
+      714,
+      2175,
+      716,
+      2248,
+      110
+    ],
+    [
+      414,
+      2173,
+      715,
+      2175,
+      110
+    ],
+    [
+      414,
+      2247,
+      715,
+      2249,
+      110
+    ],
+    [
+      1122,
+      2175,
+      1124,
+      2249,
+      104
+    ],
+    [
+      1274,
+      2175,
+      1276,
+      2249,
+      92
+    ],
+    [
+      1124,
+      2174,
+      1275,
+      2175,
+      110
+    ],
+    [
+      1124,
+      2248,
+      1275,
+      2249,
+      110
+    ],
+    [
+      1400,
+      2075,
+      1402,
+      2152,
+      110
+    ],
+    [
+      1510,
+      2075,
+      1512,
+      2152,
+      110
+    ],
+    [
+      1401,
+      2075,
+      1512,
+      2077,
+      110
+    ],
+    [
+      1401,
+      2150,
+      1512,
+      2151,
+      110
+    ]
+  ],
+  "bars": [],
+  "arrows": [],
+  "ellipses": [],
+  "labels": [
+    {
+      "text": "SPC/FFA REGIONAL PURSE SEINE OBSERVER",
+      "x": 355,
+      "y": 93,
+      "font": "LiberationSerif-Bold",
+      "size": 34,
+      "stretch": 0.92
+    },
+    {
+      "text": "SET DETAILS",
+      "x": 599,
+      "y": 132,
+      "font": "LiberationSerif-Bold",
+      "size": 34,
+      "stretch": 0.92
+    },
+    {
+      "text": "FORM PS - 3",
+      "x": 1321,
+      "y": 112,
+      "font": "LiberationSans-Bold",
+      "size": 31,
+      "stretch": 1.0
+    },
+    {
+      "text": "REVISED NOV. 2007",
+      "x": 122,
+      "y": 169,
+      "font": "LiberationSans-Bold",
+      "size": 12,
+      "stretch": 1.08,
+      "reversed": true
+    },
+    {
+      "text": "OBSERVER NAME",
+      "x": 123,
+      "y": 191,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "VESSEL NAME",
+      "x": 685,
+      "y": 191,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "PAGE",
+      "x": 1251,
+      "y": 191,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "OF",
+      "x": 1425,
+      "y": 191,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "(SET No.)",
+      "x": 1317,
+      "y": 238,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "OBSERVER TRIP I.D. NUMBER",
+      "x": 123,
+      "y": 266,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "START OF SET DATE AND TIME",
+      "x": 582,
+      "y": 265,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "START OF SET DATE AND TIME",
+      "x": 1124,
+      "y": 265,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "DD",
+      "x": 670,
+      "y": 288,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "MM",
+      "x": 734,
+      "y": 289,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "YY",
+      "x": 803,
+      "y": 288,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "hh",
+      "x": 874,
+      "y": 288,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "mm",
+      "x": 940,
+      "y": 291,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "DD",
+      "x": 1218,
+      "y": 289,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "MM",
+      "x": 1283,
+      "y": 289,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "YY",
+      "x": 1351,
+      "y": 289,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "hh",
+      "x": 1422,
+      "y": 289,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "mm",
+      "x": 1483,
+      "y": 291,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "OBSERVER:",
+      "x": 491,
+      "y": 296,
+      "font": "LiberationSerif-Regular",
+      "size": 21,
+      "stretch": 1.0
+    },
+    {
+      "text": "(see PS-2)",
+      "x": 507,
+      "y": 322,
+      "font": "LiberationSerif-Regular",
+      "size": 21,
+      "stretch": 0.96
+    },
+    {
+      "text": "VESSEL LOG:",
+      "x": 1026,
+      "y": 309,
+      "font": "LiberationSerif-Regular",
+      "size": 21,
+      "stretch": 1.0
+    },
+    {
+      "text": "SET SEQUENCE TIMES",
+      "x": 140,
+      "y": 365,
+      "font": "LiberationSerif-Bold",
+      "size": 29,
+      "stretch": 0.92
+    },
+    {
+      "text": "EVENT:",
+      "x": 177,
+      "y": 410,
+      "font": "LiberationSerif-Regular",
+      "size": 21,
+      "stretch": 1.04
+    },
+    {
+      "text": "TIME:",
+      "x": 187,
+      "y": 466,
+      "font": "LiberationSerif-Regular",
+      "size": 21,
+      "stretch": 1.0
+    },
+    {
+      "text": "START OF SET",
+      "x": 351,
+      "y": 399,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "BEGIN PURSING",
+      "x": 543,
+      "y": 398,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "END PURSING",
+      "x": 756,
+      "y": 399,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "BEGIN",
+      "x": 992,
+      "y": 399,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 1.0
+    },
+    {
+      "text": "END",
+      "x": 1208,
+      "y": 400,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "END OF SET",
+      "x": 1376,
+      "y": 399,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "(SKIFF OFF)",
+      "x": 362,
+      "y": 422,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "(WINCH ON)",
+      "x": 562,
+      "y": 421,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "(RINGS UP)",
+      "x": 770,
+      "y": 421,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "BRAILING",
+      "x": 979,
+      "y": 422,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "BRAILING",
+      "x": 1184,
+      "y": 422,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "(SKIFF ON BOARD)",
+      "x": 1348,
+      "y": 422,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 0.96
+    },
+    {
+      "text": "CUMULATIVE CATCH ONBOARD",
+      "x": 123,
+      "y": 519,
+      "font": "LiberationSerif-Bold",
+      "size": 29,
+      "stretch": 0.92
+    },
+    {
+      "text": "(mT)",
+      "x": 568,
+      "y": 518,
+      "font": "LiberationSerif-Bold",
+      "size": 29,
+      "stretch": 0.88
+    },
+    {
+      "text": "(a)",
+      "x": 124,
+      "y": 553,
+      "font": "LiberationSans-Regular",
+      "size": 25,
+      "stretch": 1.04
+    },
+    {
+      "text": "+ (b)",
+      "x": 564,
+      "y": 554,
+      "font": "LiberationSans-Regular",
+      "size": 25,
+      "stretch": 1.04
+    },
+    {
+      "text": "= (c)",
+      "x": 905,
+      "y": 554,
+      "font": "LiberationSans-Regular",
+      "size": 25,
+      "stretch": 1.04
+    },
+    {
+      "text": "ONBOARD TOTAL",
+      "x": 194,
+      "y": 561,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "BEFORE THIS SET",
+      "x": 191,
+      "y": 584,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "TOTAL",
+      "x": 653,
+      "y": 527,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "TONNAGE",
+      "x": 641,
+      "y": 553,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "RETAINED",
+      "x": 640,
+      "y": 576,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "THIS SET",
+      "x": 644,
+      "y": 599,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "NEW",
+      "x": 1004,
+      "y": 526,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "ONBOARD",
+      "x": 980,
+      "y": 550,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "TOTAL",
+      "x": 997,
+      "y": 573,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "((a) + (b))",
+      "x": 988,
+      "y": 597,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "(c) from previous PS-3",
+      "x": 158,
+      "y": 633,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "+ / - fish transfers onto or off vessel between sets",
+      "x": 134,
+      "y": 663,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Is this vessel tonnage",
+      "x": 582,
+      "y": 632,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "only from this one set ?",
+      "x": 574,
+      "y": 655,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "obs",
+      "x": 385,
+      "y": 553,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "ves",
+      "x": 385,
+      "y": 600,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.04
+    },
+    {
+      "text": "obs",
+      "x": 753,
+      "y": 531,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "ves",
+      "x": 753,
+      "y": 578,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "obs",
+      "x": 1093,
+      "y": 531,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "ves",
+      "x": 1092,
+      "y": 578,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.12
+    },
+    {
+      "text": "mT",
+      "x": 1241,
+      "y": 663,
+      "font": "LiberationSans-Regular",
+      "size": 16,
+      "stretch": 1.12
+    },
+    {
+      "text": "Y / N",
+      "x": 797,
+      "y": 634,
+      "font": "LiberationSerif-Bold",
+      "size": 32,
+      "stretch": 1.0
+    },
+    {
+      "text": "OBS",
+      "x": 901,
+      "y": 601,
+      "font": "LiberationSerif-Bold",
+      "size": 28,
+      "stretch": 0.92
+    },
+    {
+      "text": "TOTAL TUNA THIS SET",
+      "x": 896,
+      "y": 637,
+      "font": "LiberationSerif-Bold",
+      "size": 24,
+      "stretch": 0.96
+    },
+    {
+      "text": "total catch minus other species",
+      "x": 901,
+      "y": 666,
+      "font": "LiberationSerif-Bold",
+      "size": 19,
+      "stretch": 1.0
+    },
+    {
+      "text": "SUM OF ALL BRAILS",
+      "x": 1302,
+      "y": 522,
+      "font": "LiberationSans-Bold",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "see",
+      "x": 1308,
+      "y": 582,
+      "font": "LiberationSans-Bold",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "PS-4",
+      "x": 1303,
+      "y": 603,
+      "font": "LiberationSans-Bold",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "BRAIL",
+      "x": 1372,
+      "y": 562,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "1",
+      "x": 1393,
+      "y": 586,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BRAIL",
+      "x": 1372,
+      "y": 627,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "2",
+      "x": 1394,
+      "y": 651,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 0.96
+    },
+    {
+      "text": "TOTAL",
+      "x": 142,
+      "y": 704,
+      "font": "LiberationSans-Bold",
+      "size": 27,
+      "stretch": 1.08
+    },
+    {
+      "text": "DISCARDED",
+      "x": 145,
+      "y": 938,
+      "font": "LiberationSans-Bold",
+      "size": 27,
+      "stretch": 1.04
+    },
+    {
+      "text": "RETAINED",
+      "x": 144,
+      "y": 1243,
+      "font": "LiberationSans-Bold",
+      "size": 27,
+      "stretch": 1.08
+    },
+    {
+      "text": "LARGE",
+      "x": 148,
+      "y": 1416,
+      "font": "LiberationSans-Bold",
+      "size": 27,
+      "stretch": 1.0
+    },
+    {
+      "text": "SKJ - YFT - BET",
+      "x": 331,
+      "y": 705,
+      "font": "LiberationSerif-Bold",
+      "size": 26,
+      "stretch": 1.0
+    },
+    {
+      "text": "SKJ - YFT - BET",
+      "x": 327,
+      "y": 938,
+      "font": "LiberationSerif-Bold",
+      "size": 26,
+      "stretch": 1.0
+    },
+    {
+      "text": "OTHER SPECIES",
+      "x": 575,
+      "y": 705,
+      "font": "LiberationSerif-Bold",
+      "size": 26,
+      "stretch": 1.0
+    },
+    {
+      "text": "SKJ - YFT -",
+      "x": 384,
+      "y": 1229,
+      "font": "LiberationSerif-Bold",
+      "size": 25,
+      "stretch": 1.08
+    },
+    {
+      "text": "BET",
+      "x": 474,
+      "y": 1260,
+      "font": "LiberationSerif-Bold",
+      "size": 25,
+      "stretch": 1.04
+    },
+    {
+      "text": "TUNA IN",
+      "x": 415,
+      "y": 1403,
+      "font": "LiberationSerif-Bold",
+      "size": 25,
+      "stretch": 1.08
+    },
+    {
+      "text": "CATCH",
+      "x": 433,
+      "y": 1433,
+      "font": "LiberationSerif-Bold",
+      "size": 25,
+      "stretch": 1.08
+    },
+    {
+      "text": "SPECIES",
+      "x": 143,
+      "y": 752,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "SPECIES",
+      "x": 562,
+      "y": 740,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "CODE",
+      "x": 575,
+      "y": 764,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "FATE",
+      "x": 676,
+      "y": 740,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.12
+    },
+    {
+      "text": "CODE",
+      "x": 673,
+      "y": 764,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "OBSERVER",
+      "x": 806,
+      "y": 740,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "(mT)",
+      "x": 786,
+      "y": 763,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "NUMBER",
+      "x": 866,
+      "y": 764,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "VESSEL LOG",
+      "x": 1001,
+      "y": 741,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.12
+    },
+    {
+      "text": "(mT)",
+      "x": 987,
+      "y": 764,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "NUMBER",
+      "x": 1066,
+      "y": 764,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "COMMENTS",
+      "x": 1295,
+      "y": 753,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "SKJ",
+      "x": 279,
+      "y": 751,
+      "font": "LiberationSerif-Regular",
+      "size": 22,
+      "stretch": 1.04
+    },
+    {
+      "text": "YFT",
+      "x": 377,
+      "y": 751,
+      "font": "LiberationSerif-Regular",
+      "size": 22,
+      "stretch": 1.04
+    },
+    {
+      "text": "BET",
+      "x": 474,
+      "y": 751,
+      "font": "LiberationSerif-Regular",
+      "size": 22,
+      "stretch": 1.08
+    },
+    {
+      "text": "RWW",
+      "x": 268,
+      "y": 1289,
+      "font": "LiberationSerif-Regular",
+      "size": 22,
+      "stretch": 1.12
+    },
+    {
+      "text": "RWW",
+      "x": 368,
+      "y": 1289,
+      "font": "LiberationSerif-Regular",
+      "size": 22,
+      "stretch": 1.12
+    },
+    {
+      "text": "RWW",
+      "x": 466,
+      "y": 1289,
+      "font": "LiberationSerif-Regular",
+      "size": 22,
+      "stretch": 1.12
+    },
+    {
+      "text": "YES / NO",
+      "x": 143,
+      "y": 802,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "OBS (mT)",
+      "x": 142,
+      "y": 889,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "YES/NO",
+      "x": 148,
+      "y": 983,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "FATE",
+      "x": 161,
+      "y": 1028,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "FATE",
+      "x": 162,
+      "y": 1116,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "FATE",
+      "x": 163,
+      "y": 1292,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.08
+    },
+    {
+      "text": "OBS (mT)",
+      "x": 146,
+      "y": 1072,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.0
+    },
+    {
+      "text": "OBS (mT)",
+      "x": 147,
+      "y": 1160,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.0
+    },
+    {
+      "text": "OBS (mT)",
+      "x": 146,
+      "y": 1336,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "SPECIES:",
+      "x": 135,
+      "y": 1538,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.0
+    },
+    {
+      "text": "COMMENTS",
+      "x": 126,
+      "y": 1591,
+      "font": "LiberationSans-Regular",
+      "size": 17,
+      "stretch": 1.04
+    },
+    {
+      "text": "approx. %",
+      "x": 137,
+      "y": 845,
+      "font": "LiberationSerif-Regular",
+      "size": 23,
+      "stretch": 1.0
+    },
+    {
+      "text": "VES (mT)",
+      "x": 147,
+      "y": 1202,
+      "font": "LiberationSans-Bold",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "VES (mT)",
+      "x": 148,
+      "y": 1378,
+      "font": "LiberationSans-Bold",
+      "size": 16,
+      "stretch": 1.08
+    },
+    {
+      "text": "> 80 cm",
+      "x": 171,
+      "y": 1458,
+      "font": "LiberationSerif-Bold",
+      "size": 27,
+      "stretch": 1.08
+    },
+    {
+      "text": "(> 9kg / > 20lb)",
+      "x": 148,
+      "y": 1490,
+      "font": "LiberationSerif-Regular",
+      "size": 25,
+      "stretch": 1.0
+    },
+    {
+      "text": "approx.",
+      "x": 336,
+      "y": 1473,
+      "font": "LiberationSerif-Bold",
+      "size": 17,
+      "stretch": 0.96,
+      "rotate": 90
+    },
+    {
+      "text": "% of wgt.",
+      "x": 364,
+      "y": 1460,
+      "font": "LiberationSerif-Regular",
+      "size": 23,
+      "stretch": 1.04
+    },
+    {
+      "text": "of all tuna",
+      "x": 365,
+      "y": 1489,
+      "font": "LiberationSerif-Regular",
+      "size": 23,
+      "stretch": 1.04
+    },
+    {
+      "text": "No.",
+      "x": 486,
+      "y": 1471,
+      "font": "LiberationSerif-Bold",
+      "size": 33,
+      "stretch": 1.04
+    },
+    {
+      "text": "%",
+      "x": 433,
+      "y": 1534,
+      "font": "LiberationSerif-Bold",
+      "size": 34,
+      "stretch": 1.08
+    },
+    {
+      "text": "TOTAL CATCH",
+      "x": 569,
+      "y": 1483,
+      "font": "LiberationSans-Bold",
+      "size": 24,
+      "stretch": 1.0
+    },
+    {
+      "text": "TAGS",
+      "x": 992,
+      "y": 1483,
+      "font": "LiberationSans-Bold",
+      "size": 24,
+      "stretch": 1.0
+    },
+    {
+      "text": "mT",
+      "x": 842,
+      "y": 1524,
+      "font": "LiberationSans-Bold",
+      "size": 29,
+      "stretch": 1.0
+    },
+    {
+      "text": "(all species,",
+      "x": 597,
+      "y": 1513,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 1.08
+    },
+    {
+      "text": "including discards)",
+      "x": 567,
+      "y": 1538,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 1.08
+    },
+    {
+      "text": "How many tags",
+      "x": 953,
+      "y": 1514,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 1.08
+    },
+    {
+      "text": "were recovered ?",
+      "x": 944,
+      "y": 1539,
+      "font": "LiberationSans-Regular",
+      "size": 19,
+      "stretch": 1.08
+    },
+    {
+      "text": "(Record sp. & tag Nos",
+      "x": 1287,
+      "y": 1480,
+      "font": "LiberationSerif-Italic",
+      "size": 23,
+      "stretch": 1.0
+    },
+    {
+      "text": "below in comments",
+      "x": 1301,
+      "y": 1511,
+      "font": "LiberationSerif-Italic",
+      "size": 23,
+      "stretch": 1.0
+    },
+    {
+      "text": "Fill tag recovery forms!)",
+      "x": 1275,
+      "y": 1540,
+      "font": "LiberationSerif-Italic",
+      "size": 23,
+      "stretch": 1.0
+    },
+    {
+      "text": "SPECIES CODES",
+      "x": 494,
+      "y": 1778,
+      "font": "LiberationSerif-Bold",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "FATE CODES",
+      "x": 1220,
+      "y": 1779,
+      "font": "LiberationSerif-Bold",
+      "size": 20,
+      "stretch": 1.04
+    },
+    {
+      "text": "Marine mammal and turtle codes",
+      "x": 432,
+      "y": 2191,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "are available on Form GEN-2",
+      "x": 445,
+      "y": 2214,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "ESC =",
+      "x": 1430,
+      "y": 2093,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Escaped",
+      "x": 1420,
+      "y": 2116,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "SKJ",
+      "x": 129,
+      "y": 1806,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Skipjack",
+      "x": 184,
+      "y": 1805,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "YFT",
+      "x": 129,
+      "y": 1830,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 0.96
+    },
+    {
+      "text": "Yellowfin tuna",
+      "x": 184,
+      "y": 1830,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BET",
+      "x": 129,
+      "y": 1855,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Bigeye tuna",
+      "x": 184,
+      "y": 1855,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "FRI",
+      "x": 129,
+      "y": 1904,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Frigate tuna",
+      "x": 184,
+      "y": 1904,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BLT",
+      "x": 129,
+      "y": 1929,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Bullet tuna",
+      "x": 184,
+      "y": 1929,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "KAW",
+      "x": 130,
+      "y": 1954,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Kawakawa",
+      "x": 184,
+      "y": 1954,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 0.96
+    },
+    {
+      "text": "ALB",
+      "x": 124,
+      "y": 2005,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Albacore",
+      "x": 184,
+      "y": 2004,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "WAH",
+      "x": 129,
+      "y": 2054,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Wahoo",
+      "x": 184,
+      "y": 2054,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "BUM",
+      "x": 129,
+      "y": 2105,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Blue marlin",
+      "x": 185,
+      "y": 2104,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BLM",
+      "x": 129,
+      "y": 2130,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Black marlin",
+      "x": 184,
+      "y": 2129,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "MLS",
+      "x": 129,
+      "y": 2154,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 0.96
+    },
+    {
+      "text": "Striped marlin",
+      "x": 185,
+      "y": 2153,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "SFA",
+      "x": 129,
+      "y": 2178,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Sailfish",
+      "x": 184,
+      "y": 2178,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 0.96
+    },
+    {
+      "text": "SSP",
+      "x": 128,
+      "y": 2203,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Short billed spearfish",
+      "x": 185,
+      "y": 2202,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "SWO",
+      "x": 128,
+      "y": 2227,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Broadbill swordfish",
+      "x": 184,
+      "y": 2227,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "ABU",
+      "x": 422,
+      "y": 1806,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Sergeant major",
+      "x": 471,
+      "y": 1805,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "AMX",
+      "x": 422,
+      "y": 1831,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Amberjack",
+      "x": 472,
+      "y": 1830,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BAR",
+      "x": 422,
+      "y": 1855,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Barracudas",
+      "x": 471,
+      "y": 1855,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BAT",
+      "x": 421,
+      "y": 1880,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Batfishes",
+      "x": 471,
+      "y": 1880,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "CXS",
+      "x": 421,
+      "y": 1904,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Bigeye trevally",
+      "x": 470,
+      "y": 1904,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DOL",
+      "x": 421,
+      "y": 1929,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Mahi  mahi",
+      "x": 470,
+      "y": 1929,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "RRU",
+      "x": 421,
+      "y": 1954,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Rainbow runners",
+      "x": 470,
+      "y": 1954,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "FLF",
+      "x": 421,
+      "y": 1979,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "File fish",
+      "x": 470,
+      "y": 1979,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "TRI",
+      "x": 421,
+      "y": 2004,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Trigger fishes",
+      "x": 470,
+      "y": 2004,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "KYC",
+      "x": 421,
+      "y": 2029,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Drummer",
+      "x": 471,
+      "y": 2029,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "MSD",
+      "x": 421,
+      "y": 2054,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Mackerel scad",
+      "x": 470,
+      "y": 2054,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "PSC",
+      "x": 421,
+      "y": 2079,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Man - o - war fish",
+      "x": 470,
+      "y": 2079,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "LOB",
+      "x": 421,
+      "y": 2104,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Triple tail",
+      "x": 470,
+      "y": 2104,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BRZ",
+      "x": 421,
+      "y": 2129,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Pomfrets / ocean breams",
+      "x": 470,
+      "y": 2129,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "OCS",
+      "x": 724,
+      "y": 1806,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Oceanic whitetip",
+      "x": 785,
+      "y": 1805,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BSH",
+      "x": 724,
+      "y": 1830,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Blue whaler shark",
+      "x": 785,
+      "y": 1830,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "FAL",
+      "x": 724,
+      "y": 1855,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Silky shark",
+      "x": 785,
+      "y": 1855,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "MAK",
+      "x": 723,
+      "y": 1880,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Mako shark",
+      "x": 785,
+      "y": 1880,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "SPN",
+      "x": 722,
+      "y": 1904,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Hammerhead sharks",
+      "x": 785,
+      "y": 1904,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "THR",
+      "x": 723,
+      "y": 1929,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Thresher sharks",
+      "x": 784,
+      "y": 1929,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "RHN",
+      "x": 723,
+      "y": 1954,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Whale shark",
+      "x": 784,
+      "y": 1954,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "MAN",
+      "x": 723,
+      "y": 1979,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Manta ray",
+      "x": 784,
+      "y": 1979,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "MOX",
+      "x": 723,
+      "y": 2004,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Sunfish",
+      "x": 785,
+      "y": 2004,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "SQU",
+      "x": 723,
+      "y": 2029,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Squid",
+      "x": 785,
+      "y": 2029,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "FRZ",
+      "x": 722,
+      "y": 2054,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Frigate and bullet tuna",
+      "x": 785,
+      "y": 2053,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "TUN",
+      "x": 722,
+      "y": 2079,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Tuna (unidentified)",
+      "x": 785,
+      "y": 2079,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "TRE",
+      "x": 722,
+      "y": 2104,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Trevally (unidentified)",
+      "x": 783,
+      "y": 2104,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "UNS",
+      "x": 722,
+      "y": 2129,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Fish (unidentified)",
+      "x": 785,
+      "y": 2128,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "BIZ",
+      "x": 722,
+      "y": 2203,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Bird (unidentified)",
+      "x": 784,
+      "y": 2202,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "RWW",
+      "x": 1064,
+      "y": 1806,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Retained",
+      "x": 1127,
+      "y": 1806,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "RHG",
+      "x": 1065,
+      "y": 1831,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Retained",
+      "x": 1127,
+      "y": 1831,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "RGG",
+      "x": 1065,
+      "y": 1855,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Retained - gilled and gutted (kept for sale)",
+      "x": 1128,
+      "y": 1856,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "RPT",
+      "x": 1065,
+      "y": 1880,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Retained",
+      "x": 1126,
+      "y": 1880,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "RCC",
+      "x": 1065,
+      "y": 1905,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Retained",
+      "x": 1126,
+      "y": 1905,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "ROR",
+      "x": 1064,
+      "y": 1929,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Retained",
+      "x": 1126,
+      "y": 1930,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "RFR",
+      "x": 1065,
+      "y": 1954,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Retained trunk - fins retained (shark only)",
+      "x": 1127,
+      "y": 1955,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DFR",
+      "x": 1065,
+      "y": 1979,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Discarded trunk - fins retained (shark only)",
+      "x": 1127,
+      "y": 1979,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DTS",
+      "x": 1064,
+      "y": 2004,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Discarded - too small (tuna  only)",
+      "x": 1127,
+      "y": 2004,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DGD",
+      "x": 1065,
+      "y": 2029,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Discarded - gear damage (tuna only)",
+      "x": 1127,
+      "y": 2029,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DVF",
+      "x": 1065,
+      "y": 2054,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Discarded - vessel fully loaded",
+      "x": 1126,
+      "y": 2054,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DUS",
+      "x": 1065,
+      "y": 2079,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Discarded - unwanted species",
+      "x": 1127,
+      "y": 2079,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DSD",
+      "x": 1065,
+      "y": 2104,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Discarded - shark damage",
+      "x": 1127,
+      "y": 2104,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DWD",
+      "x": 1064,
+      "y": 2129,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Discarded - whale damage",
+      "x": 1126,
+      "y": 2129,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DPQ",
+      "x": 1064,
+      "y": 2153,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "Discarded - poor quality",
+      "x": 1126,
+      "y": 2153,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DPA -",
+      "x": 1064,
+      "y": 2178,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Discarded",
+      "x": 1126,
+      "y": 2179,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DPD -",
+      "x": 1064,
+      "y": 2203,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DPU -",
+      "x": 1064,
+      "y": 2227,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "DOR",
+      "x": 1063,
+      "y": 2252,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.04
+    },
+    {
+      "text": "Discarded - other reasons (specify)",
+      "x": 1126,
+      "y": 2252,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "- whole weight",
+      "x": 1211,
+      "y": 1806,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 0.96
+    },
+    {
+      "text": "- headed and gutted (billfish only)",
+      "x": 1210,
+      "y": 1831,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "- partial  (e.g. fillet, loin)",
+      "x": 1209,
+      "y": 1881,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "- crew consumption (onboard)",
+      "x": 1209,
+      "y": 1905,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "- other reason (specify)",
+      "x": 1208,
+      "y": 1930,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "- alive (DPA)",
+      "x": 1282,
+      "y": 2179,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "- dead (DPD)",
+      "x": 1283,
+      "y": 2203,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "- unknown condition (DPU)",
+      "x": 1284,
+      "y": 2227,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "- species of",
+      "x": 1142,
+      "y": 2202,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    },
+    {
+      "text": "special interest",
+      "x": 1136,
+      "y": 2226,
+      "font": "LiberationSans-Regular",
+      "size": 18,
+      "stretch": 1.0
+    }
+  ]
+}

@@ -266,3 +266,13 @@ def test_best_page_needs_a_packaged_form():
         align_to_best_page(
             np.full((200, 200), 255, np.uint8), Revision.v2007, FormName.PS5
         )
+
+
+def test_packaged_json_has_a_line_for_each_field():
+    """So a change to a form shows up as a readable diff."""
+    assets = ROOT / "src" / "regional_observer_workbook" / "assets"
+    files = sorted(assets.rglob("*.json"))
+    assert files
+    for path in files:
+        text = path.read_text(encoding="utf-8")
+        assert text.rstrip("\n") == json.dumps(json.loads(text), indent=2), path.name
